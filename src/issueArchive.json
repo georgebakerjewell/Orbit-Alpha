@@ -1,5 +1,16 @@
 [
   {
+    "issue": 33,
+    "date": "2026-11-29",
+    "title": "A Thanksgiving rebound papers over AI nerves still rattling the space trade",
+    "url": "https://orbit-alpha.beehiiv.com/p/orbit-alpha-issue-33",
+    "description": "It was a quiet week for company specific headlines across the sector, with the holiday schedule and a broad market swing doing most of the work. Space...",
+    "tickers": [
+      "SPCX",
+      "RKLB"
+    ]
+  },
+  {
     "issue": 32,
     "date": "2026-11-22",
     "title": "SpaceX's AI pivot collides with a broader tech selloff, while a rocket failure two states away reshapes the launch queue",
@@ -366,28 +377,6 @@
       "VSAT",
       "BKSY",
       "SPCE"
-    ]
-  },
-  {
-    "issue": 13,
-    "date": "2026-07-12",
-    "title": "The index funds bought. Everyone else sold.",
-    "url": "https://orbit-alpha.beehiiv.com/p/orbit-alpha-issue-13",
-    "description": "SpaceX officially joined the Nasdaq-100 before Monday's open, triggering an estimated $4.3 billion in passive fund purchases into a stock with...",
-    "tickers": [
-      "SPCX",
-      "RKLB",
-      "ASTS",
-      "PL",
-      "FLY",
-      "RDW",
-      "LUNR",
-      "GSAT",
-      "MDA",
-      "VSAT",
-      "BKSY",
-      "SPCE",
-      "SPIR"
     ]
   }
 ]
