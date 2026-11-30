@@ -410,13 +410,14 @@
     "vehicle": "Delta-class spaceship Apeiron, carried by VMS Eve",
     "status": "upcoming",
     "date": null,
-    "dateText": "Flight tests after avionics software validation; first commercial spaceflight expected early second quarter 2027",
-    "summary": "Virgin Galactic flew its first Delta-class spaceship, Apeiron, to Spaceport America on 28 October 2026 ahead of captive carry, glide and powered test flights. First commercial service is now expected in early Q2 2027, the flights meant to return the company to revenue.",
+    "dateText": "First glide flight expected in January 2027; first commercial spaceflight expected early second quarter 2027 (Virgin Galactic, 12 November 2026)",
+    "summary": "Virgin Galactic expects the first glide flight of its Delta-class spaceship Apeiron in January 2027, after a captive carry flight over Spaceport America. First commercial spaceflight is expected in early Q2 2027, the flights meant to return the company to revenue.",
     "stakes": [
-      "On 26 October 2026 Virgin Galactic moved its first Delta commercial spaceflight from February 2027 to early in the second quarter of 2027, citing extra time for avionics software integration and validation (Yahoo Finance).",
-      "The shares fell about 2% after hours on the announcement (Yahoo Finance); an earlier delay in August, from the fourth quarter of 2026 to February 2027, was followed by a fall of about 13% after hours (TechTimes).",
-      "A second Delta ship is expected to enter service in late Q2 or early Q3 2027, with two-ship commercial operations targeted for early Q3 2027 (Yahoo Finance).",
-      "Cash, cash equivalents and marketable securities were $286 million at 30 June 2026."
+      "With its third quarter 2026 results on 12 November, Virgin Galactic said flight test begins with a captive carry flight above Spaceport America, followed by Apeiron's first glide flight, expected in January, and kept first commercial spaceflight in early Q2 2027.",
+      "On 26 October 2026 the company had moved first commercial spaceflight from February 2027 to early Q2 2027, citing extra time for avionics software integration and validation (Yahoo Finance).",
+      "Cash, cash equivalents and marketable securities were $184 million at 30 September 2026, and fourth quarter 2026 free cash flow is expected to be negative $80 million to $90 million (Virgin Galactic).",
+      "Alongside the results the company disclosed plans for a $250 million at-the-market share sale programme; SPCE closed down 31.1% at $1.84 the next day (Seeking Alpha, price data).",
+      "A second Delta ship is expected to begin commercial spaceflight in late Q2 or early Q3 2027 (Virgin Galactic)."
     ],
     "facts": [
       [
@@ -433,7 +434,7 @@
       ],
       [
         "Test sequence",
-        "Avionics software validation, then captive carry, glide and powered flights"
+        "Captive carry flight, then first glide flight (expected January 2027), then powered flights"
       ],
       [
         "Commercial service",
@@ -441,7 +442,7 @@
       ],
       [
         "Second ship",
-        "Expected in service late Q2 or early Q3 2027"
+        "Expected to begin commercial spaceflight late Q2 or early Q3 2027"
       ]
     ],
     "sources": [
@@ -464,9 +465,25 @@
       [
         "TechTimes: Delta delay pushes launch to February",
         "https://www.techtimes.com/articles/324278/20260813/virgin-galactic-hits-80m-cash-floor-delta-avionics-delay-pushes-launch-february.htm"
+      ],
+      [
+        "Virgin Galactic: Third quarter 2026 results and business update (SEC exhibit, 12 November 2026)",
+        "https://www.sec.gov/Archives/edgar/data/1706946/000119312526458580/d183696dex991.htm"
+      ],
+      [
+        "Virgin Galactic on X: Q3 2026 takeaways",
+        "https://x.com/virgingalactic/status/2121001403904897057"
+      ],
+      [
+        "Seeking Alpha: Virgin Galactic plunges 19% on results and financing plan",
+        "https://seekingalpha.com/news/4672418-virgin-galactic-plunges-19-on-results-and-financing-plan"
+      ],
+      [
+        "Yahoo Finance: SPCE price history",
+        "https://finance.yahoo.com/quote/SPCE/history/"
       ]
     ],
-    "updated": "2026-10-29",
+    "updated": "2026-11-30",
     "history": [
       [
         "Delta service delay announced with Q2 results",
@@ -479,6 +496,12 @@
         "26 October 2026",
         "Avionics software work cited",
         "SPCE down about 2% after hours (Yahoo Finance)"
+      ],
+      [
+        "Q3 2026 results and $250 million at-the-market share sale plan",
+        "12 November 2026 (after the close)",
+        "First glide flight guided for January 2027; cash of $184 million at 30 September",
+        "SPCE closed down 31.1% at $1.84 on 13 November, from $2.67 (price data, Seeking Alpha)"
       ]
     ]
   },
