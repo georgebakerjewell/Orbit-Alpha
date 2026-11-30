@@ -756,7 +756,7 @@ function AiWelcomeBar({ path }) {
   const offer = pageOffer(path, barEarnings.data);
   const logged = useRef("");
   // Event pages already put their sign-up box straight under the answer (and greet AI visitors there).
-  const earlyBox = path === "/spacex-stock/lockup-calendar" || /^\/(results|earnings-preview|articles)\/./.test(path);
+  const earlyBox = path === "/spacex-stock/lockup-calendar" || /^\/(results|earnings-preview|articles|launches)\/./.test(path);
   const show = v && !closed && !window.__oaOwner && !(subscribed && !done) && path !== "/newsletter" && !earlyBox;
   useEffect(() => { if (show && logged.current !== path) { logged.current = path; window.posthog?.capture?.("ai_bar_shown", { page: path, assistant: v.source }); } }, [show, path]);
   if (!show) return null;

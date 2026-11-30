@@ -14,6 +14,8 @@ export function buildEvents(ctx) {
   const ext = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
   const valid = events.filter((e) => e.slug && e.title && (e.tickers || []).every((t) => profiles[t]));
   const coLinks = (e) => (e.tickers || []).map((t) => `<a href="/stocks/${t.toLowerCase()}">${esc(profiles[t].name)} (${t})</a>`).join(", ");
+  // SpaceX launch pages link to the lock-up calendar, the page SPCX readers convert on most.
+  const spacex = (e) => (e.tickers || []).includes("SPCX");
   const when = (e) => (e.date ? fmtDate(e.date) : esc(e.dateText || "Date not yet set"));
   const order = (a, b) => (a.date || "9999").localeCompare(b.date || "9999");
   const upcoming = valid.filter((e) => e.status === "upcoming").sort(order);
@@ -30,12 +32,13 @@ export function buildEvents(ctx) {
       title: `${e.title}: Date and What It Means for ${(e.tickers || []).join(", ")} Stock | Orbit Alpha`,
       description: e.summary,
       body: `<div class="oa-guide"><h1>${esc(e.title)}</h1><!--oa-answer--><p>${e.status === "upcoming" ? "Scheduled" : e.status === "scrubbed" ? "Scrubbed or postponed" : "Flew"}: ${when(e)}${e.vehicle ? ` · ${esc(e.vehicle)}` : ""}. Companies involved: ${coLinks(e)}.</p>
+${spacex(e) ? `<p>Every SpaceX share release date, and how SPCX traded after each, is on the <a href="/spacex-stock/lockup-calendar">SpaceX lock-up calendar</a>.</p>` : ""}
 ${e.facts?.length ? `<h2>Key facts</h2>${table(["Item", "Detail"], e.facts)}` : ""}
 ${e.outcome ? `<h2>What happened</h2><p>${esc(e.outcome)}</p>` : ""}
 ${e.reaction ? `<h2>How the shares reacted</h2><p>${esc(e.reaction)}</p>` : ""}
 ${e.stakes?.length ? `<h2>Why it matters for the stock${(e.tickers || []).length > 1 ? "s" : ""}</h2>${list(e.stakes.map(esc))}` : ""}
 ${e.history?.length ? `<h2>Earlier launches and how the shares moved</h2>${table(["Event", "Date", "Outcome", "Share move"], e.history)}` : ""}
-<h2>More</h2>${list([...(e.tickers || []).map((t) => `<a href="/stocks/${t.toLowerCase()}">${t} stock: live price, filings and contracts</a>`), `<a href="/space-stocks/launch-events">All space stock launch events</a>`, `<a href="/markets/launches">Full upcoming launch schedule</a>`])}
+<h2>More</h2>${list([...(e.tickers || []).map((t) => `<a href="/stocks/${t.toLowerCase()}">${t} stock: live price, filings and contracts</a>`), ...(spacex(e) ? [`<a href="/spacex-stock/lockup-calendar">SpaceX lock-up calendar: every share release date</a>`] : []), `<a href="/space-stocks/launch-events">All space stock launch events</a>`, `<a href="/markets/launches">Full upcoming launch schedule</a>`])}
 ${e.sources?.length ? `<h2>Sources</h2>${list(e.sources.map(([t, u]) => ext(u, t)))}` : ""}
 <p class="oa-note">Launch dates move often; this page is updated as they change. Orbit Alpha is information, not investment advice.</p></div>`,
       answer: esc(e.summary),
