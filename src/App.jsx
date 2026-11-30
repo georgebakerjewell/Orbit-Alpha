@@ -6,7 +6,7 @@ import eventsData from "./events.json"; // launch-event pages at /launches/<slug
 import resultsData from "./results.json"; // results-day pages at /results/<slug> (src/results.json, added by a scheduled task) // Orbit Alpha news briefs, newest first (added by the News Post scheduled task) // index of full issues at /newsletter/issue-N (text in public/issues/N.json, written by scripts/update-issue.mjs)
 import { COVERED as PROFILES, ETFS, SECTOR_ORDER } from "../lib/roster.js";
 import { isNewsworthy } from "../lib/newsfilter.js"; // which headlines count as news (filters opinion, ads and noise) // the single list of covered stocks
-import { MARKET_PAGES, GUIDES, GUIDE_LIST, GUIDE_GROUPS, GUIDE_CTA, GUIDE_CTA_DEFAULT, guideCta, sectionOffer, stockTitle } from "../lib/pagemeta.js";
+import { MARKET_PAGES, GUIDES, GUIDE_LIST, GUIDE_GROUPS, GUIDE_CTA, GUIDE_CTA_DEFAULT, guideCta, sectionOffer, stockTitle, earlySignup } from "../lib/pagemeta.js";
 import { brokersFor, TOOLS, toolHref, brokerHref, anyAffiliate, RISK, DISCLOSURE } from "../lib/affiliates.js"; // /markets titles and descriptions, shared with scripts/prerender.mjs
 
 /* ════════════════════════════════════════════════════════════════════════════
@@ -715,9 +715,9 @@ function markPopupSeen() {
 // Shown once per visit (see popupSeen), never to subscribers, and only once the visitor has shown interest:
 // a second page view, reading half of a stock or news page, or moving to leave on desktop. Never in the first 10s.
 const POPUP_MIN_MS = 10000;
-// The two busiest landing pages lose most visitors before 15s (PostHog: only 10-30% of their visitors
+// The busiest landing pages (and the SpaceX answer pages) lose most visitors before 15s (PostHog: only 10-30% of their visitors
 // saw the pop-up), so there it can appear after 6s, on an 8s timer or after a quarter of the page.
-const FAST_POPUP = new Set(["/", "/spacex-stock/lockup-calendar"]);
+const FAST_POPUP = new Set(["/", "/spacex-stock/lockup-calendar", "/spacex-ipo", "/spacex-stock", "/starlink-stock"]);
 const FAST_POPUP_MIN_MS = 6000;
 // Visitors who arrived from an AI assistant this session (set in index.html from the referrer or utm_source).
 const AI_NAMES = { chatgpt: "ChatGPT", perplexity: "Perplexity", gemini: "Gemini", claude: "Claude", copilot: "Copilot" };
@@ -756,7 +756,7 @@ function AiWelcomeBar({ path }) {
   const offer = pageOffer(path, barEarnings.data);
   const logged = useRef("");
   // Event pages already put their sign-up box straight under the answer (and greet AI visitors there).
-  const earlyBox = path === "/spacex-stock/lockup-calendar" || /^\/(results|earnings-preview|articles|launches)\/./.test(path);
+  const earlyBox = earlySignup(path);
   const show = v && !closed && !window.__oaOwner && !(subscribed && !done) && path !== "/newsletter" && !earlyBox;
   useEffect(() => { if (show && logged.current !== path) { logged.current = path; window.posthog?.capture?.("ai_bar_shown", { page: path, assistant: v.source }); } }, [show, path]);
   if (!show) return null;

@@ -2,7 +2,7 @@
 // same data the dashboard shows. Called by scripts/prerender.mjs, which passes in the data it has
 // already fetched. Each guide still renders (with a short note) if a data source was unavailable.
 // Titles and descriptions live in lib/pagemeta.js (GUIDES) so the app and the static HTML match.
-import { GUIDES, GUIDE_LIST } from "../lib/pagemeta.js";
+import { GUIDES, GUIDE_LIST, earlySignup } from "../lib/pagemeta.js";
 import { buildMoreGuides, buildHub, buildAdvertise } from "./guides-more.mjs";
 import { buildSpaceX } from "./spacex.mjs";
 import { buildIpos } from "./ipos.mjs";
@@ -331,9 +331,9 @@ ${euroFaq.html}${asOfLine("Prices from Yahoo Finance; market caps from the lates
     const answer = g.answer ? `<div class="oa-answer"><p>${g.answer}</p></div>` : "";
     // Where the app places its in-guide sign-up box: after the first table, or else after the answer.
     if (g.path !== "/advertise" && g.path !== "/guides") {
-      // Event pages (lockup, results, previews, articles, launches): visitors read the answer and leave, so the
+      // Event and SpaceX answer pages (see earlySignup): visitors read the answer and leave, so the
       // sign-up goes straight under it rather than after the first table.
-      const early = g.path === "/spacex-stock/lockup-calendar" || /^\/(results|earnings-preview|articles|launches)\/./.test(g.path);
+      const early = earlySignup(g.path);
       const t = early ? -1 : g.body.indexOf("</table>");
       g.body = t > 0 ? g.body.slice(0, t + 8) + "<!--oa-cta-->" + g.body.slice(t + 8) : g.body.replace("<!--oa-answer-->", "<!--oa-answer--><!--oa-cta-->");
     }
