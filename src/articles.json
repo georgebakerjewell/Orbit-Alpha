@@ -7343,9 +7343,9 @@
  {
   "slug": "are-spacex-and-tesla-merging",
   "title": "Are SpaceX and Tesla merging?",
-  "summary": "Not yet. On 20 October 2026 Elon Musk said SpaceX and Tesla had each formed a special committee of independent directors to consider a merger, but no terms have been agreed. A deal would need approval from both committees and boards, Musk as SpaceX's controlling shareholder, and 50% of all Tesla shares.",
+  "summary": "Not yet. Both companies have special committees negotiating, and The Wall Street Journal reported on 29 November that an all-stock deal, with Tesla becoming a SpaceX subsidiary, could be agreed by the end of 2026 or soon after. A deal would need both boards, Musk at SpaceX and 50% of all Tesla shares.",
   "published": "2026-10-27",
-  "updated": "2026-11-17",
+  "updated": "2026-12-01",
   "tickers": [
    "SPCX"
   ],
@@ -7412,6 +7412,7 @@
     "Timing",
     [
      "No timetable has been announced by either company. In October Bloomberg reported a push to announce a deal in the first half of 2027. On 12 November Bloomberg reported, citing people familiar with the matter, that talks were progressing and a deal could be announced as soon as December, with early 2027 also discussed; the boards and advisers are negotiating how many SpaceX shares Tesla investors would receive and how the merged company would be governed. Neither company commented. Our numbers on what an all-share deal would mean are in [SpaceX and Tesla merger talks: the exchange ratio](/articles/spacex-tesla-merger-talks-december-exchange-ratio).",
+     "On Sunday 29 November The Wall Street Journal reported, citing people familiar with the talks, that the two companies could agree an all-stock merger by the end of 2026 or soon after. Under the structure being discussed, Tesla would become a SpaceX subsidiary and keep its brand, and Tesla shareholders would receive SpaceX shares (as reported by Startup Fortune). Some of those involved had hoped to have terms by Tesla's annual meeting on Thursday 3 December, but no merger proposal is on that ballot. SPCX closed up 3.24% at $137.92 on 30 November, back above its $135 IPO price (Gotrade). How control would split in a merged group is in [SpaceX-Tesla merger: committees and Musk's voting control](/articles/spacex-tesla-merger-committees-musk-voting-control).",
      "Tesla did not add anything on its own Q3 call on 21 October. Musk said: \"I think I said everything that should be said yesterday.\""
     ]
    ],
@@ -7426,7 +7427,7 @@
   "faq": [
    [
     "Has a SpaceX and Tesla merger been agreed?",
-    "No. Both companies have formed special committees of independent directors to consider a merger, but no terms have been agreed and SpaceX said on 22 October that its committee had made no determination."
+    "No. Both companies have special committees of independent directors negotiating, but no terms have been announced. The Wall Street Journal reported on 29 November that a deal could be agreed by the end of 2026 or soon after."
    ],
    [
     "Does Elon Musk get a vote on a SpaceX and Tesla merger?",
@@ -7438,7 +7439,7 @@
    ],
    [
     "When could a SpaceX and Tesla merger be announced?",
-    "There is no official timetable. Bloomberg reported on 12 November that a deal could be announced as soon as December, with early 2027 also discussed. Until an agreement is signed, SpaceX's filing says its special committee has made no determination."
+    "There is no official timetable. Bloomberg reported on 12 November that a deal could be announced as soon as December, and The Wall Street Journal reported on 29 November that an all-stock merger could be agreed by the end of 2026 or soon after. No merger proposal is on the ballot at Tesla's 3 December annual meeting."
    ]
   ],
   "sources": [
@@ -7481,6 +7482,14 @@
    [
     "Reuters: SpaceX, Tesla merger talks progress, Bloomberg News reports (12 November 2026)",
     "https://www.reuters.com/legal/transactional/spacex-tesla-merger-talks-progress-bloomberg-news-reports-2026-11-12/"
+   ],
+   [
+    "Startup Fortune: Tesla shareholders would get SpaceX stock in a merger that's drawing closer, citing The Wall Street Journal (30 November 2026)",
+    "https://startupfortune.com/tesla-shareholders-would-get-spacex-stock-in-a-merger-thats-drawing-closer/"
+   ],
+   [
+    "Gotrade: SpaceX stock rises 3.2% on reports of a Tesla merger (30 November 2026 close)",
+    "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-1-2026/"
    ]
   ]
  },
@@ -8718,6 +8727,282 @@
    [
     "Orbit Alpha quote data for RKLB (closing prices 16 to 25 November 2026)",
     "https://www.orbitalpha.cloud/api/quote?ticker=RKLB"
+   ]
+  ]
+ },
+ {
+  "slug": "why-is-rocket-lab-stock-down-in-2026",
+  "title": "Why is Rocket Lab stock down in 2026?",
+  "summary": "Rocket Lab closed at $54.27 on 30 November, down 22% in 2026 and 64% below its $150.23 record in May, as money rotated into SpaceX and Neutron slipped to 2027. Our sums: annualised revenue is up 49% this year, but the market now values it at 27.6 times that, half the 53.8 times at the start of the year.",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "tickers": [
+   "RKLB",
+   "SPCX"
+  ],
+  "sections": [
+   [
+    "The short answer",
+    [
+     "Rocket Lab ([RKLB](/stocks/rklb)) ended 2025 at $69.76 and closed at $54.27 on 30 November 2026, down 22.2%. The fall from its record close of $150.23 on 27 May is 63.9% (our calculations from closing prices). The shares hit their 2026 closing low of $45.42 on 20 November before a rebound, including a 6.7% rise on 30 November after Cantor Fitzgerald repeated its positive rating.",
+     "The business did not shrink. Third-quarter revenue rose 73% to a record $267.8M and backlog reached a record $3.57B. What changed is how much investors will pay for it. Four things did most of the damage: the SpaceX listing in June pulled money out of smaller space stocks, Neutron's first launch slipped from 2026 to 2027, Rocket Lab sold $3.91B of new shares, and the third quarter brought a loss per share wider than forecast and a lower gross margin."
+    ]
+   ],
+   [
+    "Orbit Alpha view: the business grew, the multiple halved",
+    [
+     "Set the share price aside and look at what the whole company is valued at against what it sells. On our sums Rocket Lab's enterprise value (market value plus debt, less cash and securities) has fallen 23% this year, while its annualised revenue has risen 49% and its backlog has nearly doubled. The price investors pay for each dollar of revenue has roughly halved, from 53.8 times to 27.6 times.",
+     {
+      "table": {
+       "head": [
+        "Measure (our calculations)",
+        "Start of 2026",
+        "Record high, 27 May",
+        "30 November 2026"
+       ],
+       "rows": [
+        [
+         "Share price (close)",
+         "$69.76 (31 Dec 2025)",
+         "$150.23",
+         "$54.27"
+        ],
+        [
+         "Shares outstanding",
+         "567.4M (20 Feb)",
+         "578.8M (30 Apr)",
+         "632.0M (4 Nov)"
+        ],
+        [
+         "Market value",
+         "$39.6B",
+         "$86.9B",
+         "$34.3B"
+        ],
+        [
+         "Cash and marketable securities",
+         "$1.10B (31 Dec)",
+         "$1.48B (31 Mar)",
+         "$4.70B (30 Sep)"
+        ],
+        [
+         "Debt, mainly convertible notes",
+         "$154M",
+         "$39M",
+         "$3M"
+        ],
+        [
+         "Enterprise value",
+         "$38.6B",
+         "$85.5B",
+         "$29.6B"
+        ],
+        [
+         "Annualised quarterly revenue",
+         "$718.6M (Q4 2025 x 4)",
+         "$801.4M (Q1 2026 x 4)",
+         "$1,071M (Q3 2026 x 4)"
+        ],
+        [
+         "Enterprise value / annualised revenue",
+         "53.8x",
+         "106.7x",
+         "27.6x"
+        ],
+        [
+         "Backlog",
+         "$1.85B",
+         "$2.22B",
+         "$3.57B"
+        ],
+        [
+         "Enterprise value / backlog",
+         "20.9x",
+         "38.5x",
+         "8.3x"
+        ],
+        [
+         "Cash per share",
+         "$1.94",
+         "$2.55",
+         "$7.44"
+        ]
+       ]
+      }
+     },
+     "Working: market value is the closing price times the nearest reported share count; cash, debt, revenue and backlog come from the 10-K, the Q1 and Q3 10-Qs and the results releases. The 27 May column uses the latest figures published by then, so it is approximate. Annualising one quarter ignores seasonality and is a yardstick, not a forecast.",
+     "Two points follow. First, the share sales softened the fall rather than caused it. Rocket Lab sold 51.3M shares in the first nine months for $3.91B, an average of $76.29 a share, 41% above the 30 November price. Its May sales programme raised $1.06B at an average of about $135.62, close to the peak. That is why market value is down only 13% while the share price is down 22%: there are 11.4% more shares, but about $3.6B of extra cash sits behind them.",
+     "Second, not all that cash is free. The Iridium deal pays $27.00 in cash per Iridium share, about $2.86B on our sums, which would leave about $1.84B, or $2.92 a share. Adding the $2.86B back, enterprise value is about $32.5B, or 30.3 times annualised Q3 revenue. That is still a high multiple: the price assumes Neutron flies and the growth continues, which is why each Neutron delay moves the shares."
+    ]
+   ],
+   [
+    "How the shares got here",
+    [
+     {
+      "table": {
+       "head": [
+        "Date",
+        "Event",
+        "Share move"
+       ],
+       "rows": [
+        [
+         "31 December 2025",
+         "Year-end close",
+         "$69.76"
+        ],
+        [
+         "26 February 2026",
+         "Q4 2025 results: record quarterly revenue of $179.7M, backlog $1.85B",
+         "Shares went on to the May record"
+        ],
+        [
+         "27 May",
+         "Record close in the run-up to the SpaceX IPO",
+         "$150.23"
+        ],
+        [
+         "12 June",
+         "SpaceX starts trading; investors sell other space stocks to buy it (Yahoo Finance via Oninvest)",
+         "Down about 11% in early trading"
+        ],
+        [
+         "29 June",
+         "Agrees to buy Iridium for about $8B: $27 in cash plus Rocket Lab shares per Iridium share",
+         "Up nearly 16% (CNBC)"
+        ],
+        [
+         "10 August",
+         "Q2 results; an August share sales programme then sells 29.3M shares for $1.94B",
+         "$83.88 at the report (24/7 Wall St.)"
+        ],
+        [
+         "14 to 15 October",
+         "Neutron's first launch moved to 2027 after voids were found in the first-stage tank dome",
+         "Down 6.6% to $55.25 on 15 October"
+        ],
+        [
+         "5 November",
+         "Space stocks sell off alongside SpaceX",
+         "Down 12.2%"
+        ],
+        [
+         "9 November",
+         "Q3 results: loss of $0.12 a share against about $0.07 expected, non-GAAP gross margin 38.4% from 41.9%",
+         "$53.57 at the report; down 3.8% after hours"
+        ],
+        [
+         "20 November",
+         "2026 closing low",
+         "$45.42"
+        ],
+        [
+         "30 November",
+         "Cantor Fitzgerald repeats its Overweight rating, calling the shares materially undervalued",
+         "Up 6.7% to $54.27"
+        ]
+       ]
+      }
+     },
+     "The pattern is that company news did not cause the biggest moves. The Iridium deal was received well, and the single largest drawdown came from the peak into and after the SpaceX listing, when money rotated to the new giant. On SpaceX's first day AST SpaceMobile fell about 14% and Redwire about 11% as well, per the same report. See [SpaceX stock](/stocks/spcx) for how the new listing has traded since."
+    ]
+   ],
+   [
+    "What the results say about the slide",
+    [
+     "The Q3 miss was mostly one-off costs. 24/7 Wall St. attributes it to a $27.3M loss on extinguishing debt, after Rocket Lab terminated its $3.6B Iridium bridge loan commitment unused, and $21.3M of Iridium transaction costs. The gross margin dip matters more for the valuation argument, because a 27.6 times revenue multiple only holds if margins rise as volume grows. Rocket Lab guided Q4 non-GAAP gross margin to 39% to 41%, back above the Q3 level. The full figures are on the [Rocket Lab Q3 2026 results page](/results/rklb-q3-2026).",
+     "Electron pricing is one lever on margin: see [Is Rocket Lab raising Electron prices?](/articles/is-rocket-lab-raising-electron-prices). The bigger one is Neutron, covered in [When is Rocket Lab's Neutron first launch?](/articles/when-is-rocket-lab-neutron-first-launch)."
+    ]
+   ],
+   [
+    "What to watch next",
+    [
+     {
+      "list": [
+       "Q4 2026 results (the Q4 2025 results came out on 26 February): guidance is revenue of $270M to $290M and an adjusted EBITDA loss of $14M to $20M (see the [RKLB earnings preview](/earnings-preview/rklb)).",
+       "End of Q1 2027: Rocket Lab expects to finish cryo and hydrostatic testing of the redesigned Neutron tank and then set a launch date.",
+       "FCC consent for the Iridium deal, targeted to close by mid-2027; Rocket Lab's share price below $67.50 changes what Iridium holders receive, not how many shares Rocket Lab issues (see [When will the Rocket Lab Iridium deal close?](/articles/when-will-rocket-lab-iridium-deal-close)).",
+       "Further share sales: the 10-Q cover shows 632.0M shares on 4 November, so any new count in the 10-K will show whether selling continued in Q4."
+      ]
+     },
+     "For how the valuation compares with its rivals see [Rocket Lab vs SpaceX](/compare/spacex-vs-rocket-lab) and [Rocket Lab vs Firefly](/compare/rocket-lab-vs-firefly), and for cash across the sector the [cash runway guide](/space-stocks/cash-runway)."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "How much has Rocket Lab stock fallen in 2026?",
+    "It closed at $54.27 on 30 November 2026, down 22.2% from $69.76 at the end of 2025 and 63.9% below its record close of $150.23 on 27 May 2026 (our calculations from closing prices)."
+   ],
+   [
+    "Why did Rocket Lab stock drop after its May high?",
+    "The biggest move came around SpaceX's 12 June listing, when investors rotated money into SpaceX. Later the Neutron delay to 2027, $3.91B of share sales and a weaker third-quarter margin added to the fall. Revenue and backlog kept growing."
+   ],
+   [
+    "Is Rocket Lab's business shrinking?",
+    "No. Q3 2026 revenue rose 73% to a record $267.8M and backlog reached a record $3.57B. On our sums the market now values the company at 27.6 times annualised Q3 revenue, against 53.8 times at the start of 2026."
+   ],
+   [
+    "How much cash does Rocket Lab have?",
+    "$4.70B of cash and marketable securities at 30 September 2026, about $7.44 a share on 632.0M shares. About $2.86B of it is needed for the cash part of the Iridium deal, on our sums."
+   ]
+  ],
+  "sources": [
+   [
+    "Rocket Lab Announces Fourth Quarter and Full Year 2025 Financial Results (Exhibit 99.1, SEC EDGAR, 26 February 2026)",
+    "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000012/rklb-02262026ex991.htm"
+   ],
+   [
+    "Rocket Lab Form 10-K for 2025: shares outstanding on 20 February 2026 (SEC EDGAR)",
+    "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm"
+   ],
+   [
+    "Rocket Lab Form 10-Q for the quarter to 31 March 2026 (SEC EDGAR)",
+    "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000028/rklb-20260331.htm"
+   ],
+   [
+    "Rocket Lab Form 10-Q for the quarter to 30 September 2026: share sales, cash, backlog, shares on 4 November (SEC EDGAR)",
+    "https://www.sec.gov/Archives/edgar/data/0001819994/000181999426000074/rklb-20260930.htm"
+   ],
+   [
+    "Rocket Lab Announces Third Quarter 2026 Financial Results (Exhibit 99.1, SEC EDGAR)",
+    "https://www.sec.gov/Archives/edgar/data/0001819994/000181999426000073/rklb-11092026ex991.htm"
+   ],
+   [
+    "Macrotrends: Rocket Lab stock price history (2025 close, record close, 2026 low)",
+    "https://www.macrotrends.net/stocks/charts/RKLB/rocket-lab/stock-price-history"
+   ],
+   [
+    "Orbit Alpha quote API: RKLB closes 19 to 30 November 2026",
+    "https://www.orbitalpha.cloud/api/quote?ticker=RKLB"
+   ],
+   [
+    "Oninvest: Space stocks open with big losses as SpaceX goes public (12 June 2026)",
+    "https://en.oninvest.com/article/space-stocks-open-with-big-losses-as-spacex-goes-public"
+   ],
+   [
+    "CNBC: Rocket Lab pops 16%, Iridium soars 25% on $8 billion space consolidation deal (29 June 2026)",
+    "https://www.cnbc.com/2026/06/29/rocket-lab-buys-iridium.html"
+   ],
+   [
+    "The Motley Fool: Rocket Lab pushes Neutron launch to 2027, stock falls 7% (15 October 2026)",
+    "https://www.fool.com/coverage/stock-market-today/2026/10/15/stock-market-today-oct-15-rocket-lab-pushes-neutron-launch-to-2027-stock-falls-7/"
+   ],
+   [
+    "24/7 Wall St.: SpaceX and Tesla sink 9%; Rocket Lab and AST SpaceMobile tumble 13% (5 November 2026)",
+    "https://247wallst.com/investing/2026/11/05/spacex-and-tesla-sink-9-as-texas-election-fallout-threatens-musks-data-center-plans-rocket-lab-and-ast-spacemobile-tumble-13/"
+   ],
+   [
+    "Investing.com: Rocket Lab falls on earnings miss despite revenue beat (9 November 2026)",
+    "https://www.investing.com/news/earnings/rocket-lab-falls-on-earnings-miss-despite-revenue-beat-5013401"
+   ],
+   [
+    "24/7 Wall St.: Rocket Lab plummeted 27% this year (30 November 2026)",
+    "https://247wallst.com/investing/2026/11/30/rocket-lab-plummeted-27-this-year-it-will-double-according-to-this-analyst-others-close-behind/"
+   ],
+   [
+    "24/7 Wall St.: Rocket Lab surges 8% as Cantor calls it materially undervalued (30 November 2026)",
+    "https://247wallst.com/investing/2026/11/30/rocket-lab-surges-8-as-cantor-calls-it-materially-undervalued-keeps-111-target-intuitive-machines-jumps-12-planet-labs-rallies-6/"
    ]
   ]
  }
