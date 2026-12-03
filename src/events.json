@@ -139,14 +139,14 @@
     "vehicle": "Falcon 9",
     "status": "upcoming",
     "date": null,
-    "dateText": "Awaiting SpaceX launch date confirmation (AST, 9 November 2026); launch trackers list no earlier than 30 December 2026",
+    "dateText": "Awaiting SpaceX launch date confirmation (AST, 9 November 2026); Launch Library 2 now lists the first quarter of 2027 as a placeholder",
     "summary": "AST SpaceMobile's BlueBirds 14, 15 and 16 are at Cape Canaveral awaiting a SpaceX launch date, which AST had not confirmed as of 9 November 2026. The launch would take the constellation to 16 satellites as AST targets about 45 in orbit by mid 2027.",
     "stakes": [
       "In its third quarter 2026 results on 9 November, AST said BlueBirds 14 to 16 shipped to Cape Canaveral in September and are awaiting SpaceX launch date confirmation.",
       "AST now targets about 45 BlueBirds in orbit by the middle of 2027, later than the earlier aim of early 2027, and says launch agreements cover over 100 satellites to be deployed across 2027 and 2028.",
       "AST is still targeting nationwide intermittent service activation in the United States and other key markets before the end of 2026; BlueBirds 11 to 13 took the count to 13 in August 2026.",
       "The next batches follow quickly: BlueBirds 17 to 19 on Blue Origin's New Glenn in early 2027 and BlueBirds 20 to 25 on launches expected during the first quarter of 2027 (AST).",
-      "Space Launch Schedule and Orbital Radar list the Falcon 9 launch for no earlier than 30 December 2026 (Pacific time), a placeholder rather than a confirmed date."
+      "Launch Library 2 moved its placeholder for the Falcon 9 launch from 30 December 2026 to the first quarter of 2027 (record updated 29 November); it marks the date as an estimate, not a confirmed slot."
     ],
     "facts": [
       [
@@ -218,9 +218,13 @@
       [
         "Space Launch Schedule: BlueBird 14-16 (Block 2 #9-11)",
         "https://www.spacelaunchschedule.com/launch/falcon-9-block-5-bluebird-14-16-block-2-9-11/"
+      ],
+      [
+        "Launch Library 2: BlueBird 14-16 (Block 2 #9-11)",
+        "https://ll.thespacedevs.com/2.3.0/launches/11b218b1-5e40-4b9d-854e-50320299239d/"
       ]
     ],
-    "updated": "2026-11-12"
+    "updated": "2026-12-03"
   },
   {
     "slug": "firefly-alpha-block-2-first-launch",
@@ -741,10 +745,10 @@
     "vehicle": "Starship (Super Heavy Booster 23, Ship 43)",
     "status": "upcoming",
     "date": null,
-    "dateText": "Targeted for December 2026 (NASASpaceflight, Starlust); no date announced by SpaceX",
-    "summary": "SpaceX's Starship Flight 16 is reportedly targeted for December 2026 and could be the first Starship launch from Launch Complex 39A in Florida. It follows Flight 15's first tower catch of a ship and tests SpaceX's push towards rapid reuse.",
+    "dateText": "Unconfirmed target no earlier than 10 December 2026 (NextBigFuture, 30 November 2026); no date announced by SpaceX",
+    "summary": "SpaceX's Starship Flight 16 has an unconfirmed target of no earlier than 10 December 2026, with a launch site not yet confirmed. It follows Flight 15's first tower catch of a ship and tests SpaceX's push towards rapid reuse.",
     "stakes": [
-      "Flight 16 would be the first Starship launch from the East Coast, bringing Launch Complex 39A at Kennedy Space Center online; NASASpaceflight says a significant amount of first-time work at 39A must be completed for a launch before the end of the year.",
+      "SpaceX has not confirmed where Flight 16 will launch: NASASpaceflight said in October it could be the first Starship launch from Launch Complex 39A in Florida, while NextBigFuture (30 November) says Flight 17 could be the first from 39A if Flight 16 stays at Starbase.",
       "Flight 15 on 13 November 2026 achieved the first tower catch of a Starship upper stage, but the booster catch was aborted after an early end to the boostback burn and Booster 22 was lost (SpaceX, Starlust).",
       "SpaceX plans to refly an upper stage from early 2027 and to move towards weekly launches in the first half of the year (Starlust).",
       "Analysts said the Flight 15 catch strengthened the bull case for SPCX but that they await proof of rapid reuse (Seeking Alpha via TradingView)."
@@ -763,8 +767,12 @@
         "Ship 43 (NASASpaceflight)"
       ],
       [
+        "Payload",
+        "Starlink 30-1 (NextBigFuture)"
+      ],
+      [
         "Launch site",
-        "Launch Complex 39A, Kennedy Space Center, Florida (planned, subject to change)"
+        "Starbase, Texas or Launch Complex 39A, Florida (not confirmed)"
       ],
       [
         "Mission",
@@ -791,6 +799,10 @@
     ],
     "sources": [
       [
+        "NextBigFuture: SpaceX Starship Flight 16 and 17 (30 November 2026)",
+        "https://www.nextbigfuture.com/2026/11/spacex-starship-flight-16-and-17.html"
+      ],
+      [
         "NASASpaceflight: SpaceX working through Starship Flight 15 and 16 milestones (18 October 2026)",
         "https://www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/"
       ],
@@ -815,6 +827,97 @@
         "https://finance.yahoo.com/quote/SPCX/history/"
       ]
     ],
-    "updated": "2026-11-19"
+    "updated": "2026-12-03"
+  },
+  {
+    "slug": "mda-space-chorus-launch",
+    "title": "MDA Space CHORUS Constellation Launch",
+    "tickers": [
+      "MDA"
+    ],
+    "vehicle": "Falcon 9",
+    "status": "upcoming",
+    "date": "2026-12-04",
+    "dateText": "Friday 4 December 2026 at 7:55 a.m. ET from Cape Canaveral (Launch Library 2: Go for launch)",
+    "summary": "A SpaceX Falcon 9 is due to launch MDA Space's two CHORUS radar satellites on 4 December 2026 from Cape Canaveral. CHORUS is MDA's own next-generation Earth observation constellation, which the company said it was on schedule to launch by the end of 2026.",
+    "stakes": [
+      "MDA calls CHORUS its next-generation Earth observation constellation and said in its third quarter 2026 results that it was on schedule to round out 2026 with the launch (MDA, 5 November 2026).",
+      "CHORUS joins RADARSAT-2 already in orbit with a C-band and an X-band radar satellite on the same ground track, which MDA says will give the most extensive radar imaging capacity available on the market in one system, from a 700 km-wide swath to sub-metre spotlight images (MDA).",
+      "The data feeds MDA's Geointelligence business, whose revenue rose 24.8% to C$59.9 million in the third quarter of 2026; MDA raised its 2026 revenue guidance to C$1.90 billion to C$1.95 billion (MDA).",
+      "Target users include governments, defence and security agencies, environmental monitoring bodies and commercial customers, with applications such as maritime surveillance and disaster response (MDA)."
+    ],
+    "facts": [
+      [
+        "Payload",
+        "MDA CHORUS C-band SAR and X-band SAR satellites (rideshare also carries satellites from ICEYE and PECCY, per Launch Library 2)"
+      ],
+      [
+        "Launch vehicle",
+        "Falcon 9 (SpaceX)"
+      ],
+      [
+        "Launch site",
+        "Space Launch Complex 40, Cape Canaveral Space Force Station, Florida"
+      ],
+      [
+        "Launch time",
+        "7:55 a.m. ET, 4 December 2026 (window to 8:24 a.m. ET)"
+      ],
+      [
+        "Orbit",
+        "About 600 km, 53.5 degree inclination; X-band satellite trails the C-band by about 60 minutes"
+      ],
+      [
+        "Deployment",
+        "C-band satellite at T+00:51:04, X-band satellite at T+02:00:38 (SpaceX)"
+      ],
+      [
+        "Owner and operator",
+        "MDA Space"
+      ]
+    ],
+    "history": [
+      [
+        "Globalstar HIBLEO-4 replacement launch 1 (eight MDA-built satellites)",
+        "15 August 2026",
+        "All eight satellites deployed and reached their orbital planes",
+        "MDA closed up 0.1% on the TSX on Monday 17 August (C$48.86 to C$48.89, Yahoo Finance price data)"
+      ]
+    ],
+    "sources": [
+      [
+        "SpaceX: MDA Space MDA CHORUS mission",
+        "https://www.spacex.com/launches/mdachorus"
+      ],
+      [
+        "MDA Space: MDA CHORUS",
+        "https://mda.space/chorus"
+      ],
+      [
+        "MDA Space reports third quarter 2026 results (5 November 2026)",
+        "https://mda-en.investorroom.com/2026-11-05-MDA-SPACE-REPORTS-THIRD-QUARTER-2026-RESULTS"
+      ],
+      [
+        "MDA Space selects SpaceX to launch CHORUS constellation",
+        "https://mda.space/article/mda-selects-spacex-to-launch-chorus-constellation"
+      ],
+      [
+        "Launch Library 2: Falcon 9, CHORUS",
+        "https://ll.thespacedevs.com/2.3.0/launches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/"
+      ],
+      [
+        "Florida Today: SpaceX launch to bring Friday morning sonic booms (2 December 2026)",
+        "https://www.floridatoday.com/story/tech/science/space/2026/12/02/dont-be-alarmed-spacex-sonic-booms-are-coming-friday-to-florida-after-cape-canaveral-rocket-launch/93047021007/"
+      ],
+      [
+        "Globalstar confirms successful launch of all 8 HIBLEO-4 replacement satellites (16 August 2026)",
+        "https://investors.globalstar.com/news-releases/news-release-details/globalstar-confirms-successful-launch-all-8-hibleo-4-replacement"
+      ],
+      [
+        "Yahoo Finance: MDA.TO price history",
+        "https://finance.yahoo.com/quote/MDA.TO/history/"
+      ]
+    ],
+    "updated": "2026-12-03"
   }
 ]
