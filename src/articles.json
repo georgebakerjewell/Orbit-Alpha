@@ -8301,7 +8301,7 @@
   "title": "Why has York Space Systems stock fallen so much?",
   "summary": "York (YSS) closed at $6.60 on 12 November 2026, 81% below its $34 IPO price, after the Pentagon halted SDA Tranche 3 payments, a short report and a 32% guidance cut. On our sums the market now values it below book value, at 1.9 times 2026 revenue.",
   "published": "2026-11-13",
-  "updated": "2026-11-13",
+  "updated": "2026-12-04",
   "tickers": [
    "YSS"
   ],
@@ -8447,7 +8447,7 @@
     [
      {
       "list": [
-       "19 November 2026, 5pm ET: York's investor call on the Outlook acquisition. The terms matter: York has issued $246.9M of shares for acquisitions this year, and new stock at $6.60 dilutes far more per dollar than stock at $34.",
+       "The Outlook acquisition: York held an investor call on it on 19 November 2026. The terms matter: York has issued $246.9M of shares for acquisitions this year, and new stock at $6.60 dilutes far more per dollar than stock at $34.",
        "Fourth-quarter revenue: York needs $86.9M to $106.9M to land inside its $380M to $400M guidance, against $84.2M in Q3 (our calculation). See the [York earnings preview](/earnings-preview/yss) for the next report.",
        "Cash at 31 December: whether it stays near $300M or falls by another quarter's burn of about $80M.",
        "Backlog: the first quarter that it rises because of new government awards rather than acquisitions.",
@@ -9003,6 +9003,216 @@
    [
     "24/7 Wall St.: Rocket Lab surges 8% as Cantor calls it materially undervalued (30 November 2026)",
     "https://247wallst.com/investing/2026/11/30/rocket-lab-surges-8-as-cantor-calls-it-materially-undervalued-keeps-111-target-intuitive-machines-jumps-12-planet-labs-rallies-6/"
+   ]
+  ]
+ },
+ {
+  "slug": "will-spacex-nasdaq-100-weight-rise-in-december",
+  "title": "Will SpaceX's Nasdaq-100 weight rise in December?",
+  "summary": "Probably, if Nasdaq counts the lock-up shares freed before its 30 November reference date. On our sums that lifts SpaceX past the 3x float cap, so its weight would rest on its 8.25 billion listed Class A shares: at least about 4.3%, against 2.82% after September.",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
+  "tickers": [
+   "SPCX"
+  ],
+  "sections": [
+   [
+    "The short answer",
+    [
+     "Probably, but Nasdaq will not confirm it until after the close on Friday 11 December 2026, when it publishes the results of its annual December reconstitution. The changes take effect before the open on Monday 21 December, so tracker funds will trade at the close on Friday 18 December.",
+     "Since May 2026 the Nasdaq-100 has weighted each company by the lesser of the value of its listed shares or three times the value of its free float. That float cap is what held SpaceX to 1.28% when it joined in July and to 2.82% after the September rebalance. Up to about 2.6 billion more shares came out of lock-up between the September and December reference dates, and on our arithmetic that is enough for the cap to stop binding, as long as Nasdaq counts as free float at least 55% of the 3.83 billion lock-up shares released so far, on top of the IPO shares.",
+     "The same December event adds Anthropic to the index under the fast-entry rule, which Nasdaq announced on 3 December."
+    ]
+   ],
+   [
+    "Orbit Alpha view: December is the last lock-up boost",
+    [
+     "The key number is not SpaceX's total share count but its listed Class A shares. SpaceX had 8.25 billion Class A shares and 5.33 billion unlisted Class B shares outstanding on 15 October, so only 61% of the company counts towards its index weight (our calculation from the 10-Q). Three times the free float exceeds 8.25 billion once the float reaches 2.75 billion shares. Below that, the float sets the weight; above it, the Class A count does.",
+     {
+      "table": {
+       "head": [
+        "Our worked numbers",
+        "September rebalance (reference 31 August)",
+        "December rebalance (reference 30 November)"
+       ],
+       "rows": [
+        [
+         "IPO shares (10-Q: 638.9 million)",
+         "638.9M",
+         "638.9M"
+        ],
+        [
+         "Main lock-up releases before the reference date (maximums)",
+         "1,230.5M (6 and 20 August)",
+         "3,834.7M (adds 9 September, 22 October and days 105, 120 and 135)"
+        ],
+        [
+         "Most free float Nasdaq could count",
+         "1,869.4M",
+         "4,473.6M"
+        ],
+        [
+         "Three times that float",
+         "5,608M",
+         "13,421M"
+        ],
+        [
+         "Shares counted for weighting (the lesser of 3x float and 8,247M Class A)",
+         "5,608M at most: the float cap binds",
+         "8,247M: the Class A count binds"
+        ],
+        [
+         "SPCX close on the reference date",
+         "$143.69",
+         "$137.92"
+        ],
+        [
+         "Value counted for weighting",
+         "$806bn at most",
+         "$1,137bn"
+        ],
+        [
+         "Full market value, all classes (15 October share count)",
+         "$1,951bn",
+         "$1,873bn"
+        ]
+       ]
+      }
+     },
+     "Release sizes are the maximums from the [SpaceX lockup calendar](/spacex-stock/lockup-calendar); the 59.1 million affiliate shares freed on 10 September are left out. Dollar values are our calculations at each reference-date close.",
+     "What that does to the weight, on our arithmetic: shares counted rise by at least 47% (8,247M against at most 5,608M). Over the same three months SPCX fell 4.0% (from $143.69 to $137.92) while QQQ, a proxy for the whole index, fell 8.2% (from $716.76 to $658.15). Scaling the 2.82% September weight by both gives at least about 4.3% before Anthropic is added. It is a floor, because if Nasdaq counted less float in September than our maximum, the step up is larger.",
+     "Two consequences readers will not find in the headlines. First, about 4.3% is close to 4.5%, the level at which the index's rule capping all companies above 4.5% at 48% of the index in total comes into play, so the exact figure on 11 December could be trimmed by that rule. Second, once the Class A count is the limit, further lock-up releases stop adding weight. The final main release of up to 798 million shares on 8 December falls after the 30 November reference date anyway, and it and the extended lock-ups in 2027 only raise SpaceX's index weight if Class B shares are sold and convert into Class A. From here, SpaceX's weight should move mainly with its share price relative to the other 100 or so members, not with its unlock schedule.",
+     "Scale of the trade: Nasdaq says products tracking the index hold more than $800bn. On that figure and our numbers, adding at least 2.64 billion counted shares implies tracker buying of roughly 80 million SPCX shares, about $11bn at the 30 November close (our estimate; it ignores futures, options and funds benchmarked but not fully indexed). That is a little under one day's trading at SPCX's 30 November volume of 94 million shares."
+    ]
+   ],
+   [
+    "How the Nasdaq-100 weights SpaceX",
+    [
+     {
+      "list": [
+       "Entry: since 1 May 2026 a new listing whose full market value, listed and unlisted shares together, ranks in the top 40 of current members can join after 15 trading days. SpaceX listed on 12 June and joined on 7 July.",
+       "Weight: price times the lesser of the company's eligible listed shares or three times its free-floating shares. For SpaceX, only Class A shares are listed.",
+       "Float: Nasdaq decides what counts from filings and other data, and may exclude shares held by insiders, controlling holders and strategic investors. Lock-up releases are not counted in advance.",
+       "Timing: weights are reset at quarterly rebalances in March, June, September and December, using data from the last trading day of February, May, August or November. The annual reconstitution, which can add and remove companies, runs at the same time as the December rebalance.",
+       "Caps: no company may exceed 24%, and companies weighing 4.5% or more may not exceed 48% in total."
+      ]
+     },
+     "For the separate question of when SpaceX could enter the S&P 500, see [Will SpaceX join the S&P 500?](/articles/will-spacex-join-the-sp-500)"
+    ]
+   ],
+   [
+    "Dates to watch",
+    [
+     {
+      "table": {
+       "head": [
+        "Date",
+        "Event"
+       ],
+       "rows": [
+        [
+         "30 November 2026",
+         "Reference date for the December reconstitution and rebalance (passed). SPCX closed at $137.92."
+        ],
+        [
+         "Tuesday 8 December 2026",
+         "Final main lock-up release, up to 798 million shares (after the reference date, so not in this rebalance)"
+        ],
+        [
+         "Friday 11 December 2026, after the close",
+         "Nasdaq announces the reconstitution results, including any other additions and removals"
+        ],
+        [
+         "Friday 18 December 2026, at the close",
+         "Tracker funds typically trade the changes"
+        ],
+        [
+         "Monday 21 December 2026, before the open",
+         "New weights take effect; Anthropic joins the index"
+        ],
+        [
+         "Last trading day of February 2027",
+         "Reference date for the March 2027 rebalance"
+        ]
+       ]
+      }
+     },
+     "Track the live price on the [SPCX stock page](/stocks/spcx) and the remaining releases on the [SpaceX lockup calendar](/spacex-stock/lockup-calendar)."
+    ]
+   ],
+   [
+    "What could change the answer",
+    [
+     {
+      "list": [
+       "Nasdaq's float count. If it treats many released shares as held by insiders or strategic holders and counts less than 55% of the 3.83 billion released, the float cap still binds and the weight rises by less.",
+       "The 48% collective cap, if SpaceX's uncapped weight lands above 4.5%.",
+       "Relative prices. A further fall in SPCX against the rest of the index before 18 December lowers the weight that funds actually hold.",
+       "Anthropic's entry. BlackRock estimated a starting weight of 0.5% to 1.0%; adding it shrinks every other member's weight slightly.",
+       "A Tesla deal. An all-stock merger, as reported by The Wall Street Journal, would change SpaceX's share count and Class A total; see [Are SpaceX and Tesla merging?](/articles/are-spacex-and-tesla-merging)"
+      ]
+     }
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Is SpaceX in the Nasdaq-100?",
+    "Yes. SpaceX joined the Nasdaq-100 on 7 July 2026 under the fast-entry rule Nasdaq adopted in May 2026, and its weight rose from 1.28% to 2.82% at the September rebalance."
+   ],
+   [
+    "When is the Nasdaq-100 December 2026 rebalance?",
+    "Nasdaq announces the results after the close on Friday 11 December 2026 and the changes take effect before the open on Monday 21 December, so funds trade at the close on Friday 18 December. The reference date was 30 November."
+   ],
+   [
+    "Does the 8 December SpaceX lock-up expiry count in the December rebalance?",
+    "No. It falls after the 30 November reference date. On our arithmetic it would not add index weight later either, because SpaceX's weight should by then be limited by its 8.25 billion listed Class A shares rather than its float."
+   ],
+   [
+    "Why is SpaceX's index weight below its full market value?",
+    "Only Class A shares are listed, and they were 61% of SpaceX's shares on 15 October. Until December the weight was also limited to three times the value of SpaceX's free float."
+   ]
+  ],
+  "sources": [
+   [
+    "Nasdaq: Anthropic, PBC to join the Nasdaq-100 Index; inclusion to coincide with annual December reconstitution (3 December 2026)",
+    "https://www.globenewswire.com/news-release/2026/12/04/3415341/6948/en/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution.html"
+   ],
+   [
+    "Invesco: Nasdaq-100 Index methodology updates, fast entry for mega-capitalization securities (May 2026)",
+    "https://www.invesco.com/content/dam/invesco/apac/en/pdf/insights/2026/june/invesco-nasdaq-100-index-methodology-updates-may-2026.pdf"
+   ],
+   [
+    "Nasdaq-100 Index methodology (Nasdaq Global Indexes)",
+    "https://indexes.nasdaqomx.com/docs/Methodology_NDX.pdf"
+   ],
+   [
+    "BlackRock: AI IPOs, ETF exposure and index inclusion",
+    "https://www.blackrock.com/us/financial-professionals/insights/mega-ai-ipos-and-index-inclusion"
+   ],
+   [
+    "SpaceX Form 10-Q for the quarter ended 30 September 2026",
+    "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001181412/c01951ce-0302-4129-a8f1-db6f485d2857.html"
+   ],
+   [
+    "Investing.com: SpaceX Nasdaq-100 rebalance, what the passive buying event means for SPCX (17 September 2026)",
+    "https://www.investing.com/news/stock-market-news/spacex-nasdaq100-rebalance-what-the-155b-to-22b-passive-buying-event-means-for-spcx-93CH-4906014"
+   ],
+   [
+    "MLQ.ai: Nasdaq's fast-entry rule and the December reconstitution dates (17 November 2026)",
+    "https://mlq.ai/news/nasdaqs-fast-entry-rule-puts-anthropic-on-course-to-join-the-nasdaq-100-on-dec-21-if-it-debuts-thursday/"
+   ],
+   [
+    "SpaceX IPO prospectus (Form 424B4), SEC EDGAR",
+    "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+   ],
+   [
+    "SPCX price history (Yahoo Finance)",
+    "https://finance.yahoo.com/quote/SPCX/history/"
+   ],
+   [
+    "QQQ price history (Yahoo Finance)",
+    "https://finance.yahoo.com/quote/QQQ/history/"
    ]
   ]
  }
