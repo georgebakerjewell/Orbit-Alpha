@@ -1,5 +1,22 @@
 [
   {
+    "issue": 34,
+    "date": "2026-12-06",
+    "title": "A lockup clock, a merger clock, and an Nvidia orbital computer: SpaceX's three storylines collide before December 8",
+    "url": "https://orbit-alpha.beehiiv.com/p/orbit-alpha-issue-34",
+    "description": "🌎 A lockup clock, a merger clock, and an Nvidia orbital computer: SpaceX's three storylines collide before December 8",
+    "tickers": [
+      "SPCX",
+      "RKLB",
+      "ASTS",
+      "FLY",
+      "RDW",
+      "MDA",
+      "PL",
+      "BKSY"
+    ]
+  },
+  {
     "issue": 33,
     "date": "2026-11-29",
     "title": "A Thanksgiving rebound papers over AI nerves still rattling the space trade",
@@ -352,28 +369,6 @@
       "GSAT",
       "FLY",
       "MDA",
-      "VSAT",
-      "BKSY",
-      "SPCE"
-    ]
-  },
-  {
-    "issue": 14,
-    "date": "2026-07-19",
-    "title": "Below the IPO price. Below the floor. Below everything.",
-    "url": "https://orbit-alpha.beehiiv.com/p/orbit-alpha-issue-14",
-    "description": "SpaceX broke below its $135 IPO price this week, then Starship Flight 13 scrubbed on the pad. The stock kept falling, closing Friday at approximately...",
-    "tickers": [
-      "SPCX",
-      "RKLB",
-      "ASTS",
-      "LUNR",
-      "SPIR",
-      "PL",
-      "GSAT",
-      "FLY",
-      "MDA",
-      "RDW",
       "VSAT",
       "BKSY",
       "SPCE"
