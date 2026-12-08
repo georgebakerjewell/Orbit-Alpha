@@ -7343,9 +7343,9 @@
  {
   "slug": "are-spacex-and-tesla-merging",
   "title": "Are SpaceX and Tesla merging?",
-  "summary": "Not yet. Both companies have special committees negotiating, and The Wall Street Journal reported on 29 November that an all-stock deal, with Tesla becoming a SpaceX subsidiary, could be agreed by the end of 2026 or soon after. A deal would need both boards, Musk at SpaceX and 50% of all Tesla shares.",
+  "summary": "No. On 7 December SpaceX and Tesla ended merger talks after their special committees could not agree on price and other terms, and both committees were dissolved. Tesla fell 10.4% to $368.12 that day and SPCX 2.9% to $128.20. SpaceX says it will pursue its stand-alone strategy.",
   "published": "2026-10-27",
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "tickers": [
    "SPCX"
   ],
@@ -7353,13 +7353,29 @@
    [
     "The short answer",
     [
-     "There is no merger agreement. On SpaceX's Q3 2026 results call on Tuesday 20 October, Musk said the boards of SpaceX and Tesla had each set up a special committee of independent directors to look at combining the two companies. He said the committees were formed at shareholders' request and had not agreed any terms.",
-     "Musk said he thought a merger would be \"a good idea\" but that calling it a certainty would be \"overstating it\", and that \"the shareholders have to be supportive of this\". Because he runs and is the largest individual shareholder of both companies, he said he is a conflicted party and cannot take part in the committees' discussions.",
-     "In its quarterly filing on Thursday 22 October, SpaceX said: \"No determination by our special committee has been made regarding any potential combination.\""
+     "No. In a filing on Monday 7 December, SpaceX said that after discussions \"the parties were unable to reach agreement on price and other terms\". Its special committee stopped evaluating a combination, the board dissolved the committee, and SpaceX \"will continue to focus on executing its stand-alone strategy and mission\".",
+     "Tesla filed the same day, saying the two committees could not agree terms \"including among other things, with respect to valuation\". It dissolved its own special committee and ended its advisers' engagements. CNBC reported, citing sources, that the talks had included a possible premium of 10% to 30% on Tesla's share price, but the sides could not agree within that range.",
+     "Tesla closed down 10.36% at $368.12 on 7 December. SPCX closed down 2.89% at $128.20, its third straight fall and below its $135 IPO price. Only three days earlier, Tesla's chair had said the talks were making progress but that agreement could not be guaranteed."
     ]
    ],
    [
-    "What a deal would need",
+    "How the talks started",
+    [
+     "There is no merger agreement. On SpaceX's Q3 2026 results call on Tuesday 20 October, Musk said the boards of SpaceX and Tesla had each set up a special committee of independent directors to look at combining the two companies. He said the committees were formed at shareholders' request and had not agreed any terms.",
+     "Musk said he thought a merger would be \"a good idea\" but that calling it a certainty would be \"overstating it\", and that \"the shareholders have to be supportive of this\". Because he runs and is the largest individual shareholder of both companies, he said he is a conflicted party and cannot take part in the committees' discussions.",
+     "In its quarterly filing on Thursday 22 October, SpaceX said: \"No determination by our special committee has been made regarding any potential combination.\"",
+     "The rest of this page sets out what a deal would have needed and how the talks unfolded, for the record."
+    ]
+   ],
+   [
+    "What the end of talks means for SPCX holders",
+    [
+     "In an all-stock deal SpaceX would have issued new shares to Tesla holders, so ending the talks removes that dilution. The price moves suggest who had more riding on it: Tesla lost about a tenth of its value on the day while SPCX fell less than 3%, which fits a market that had been pricing in a takeover premium for Tesla holders rather than a gain for SpaceX holders. SPCX also faced other pressure that week, including an AI stock sell-off on 4 December and the end of its main lock-up after the close on 8 December (see the [SpaceX lockup calendar](/spacex-stock/lockup-calendar)).",
+     "Neither filing rules out talks in future, but both companies dissolved their committees and Tesla ended its advisers' work, so there is no live process. The governance questions a merger raised are in [SpaceX-Tesla merger: committees and Musk's voting control](/articles/spacex-tesla-merger-committees-musk-voting-control)."
+    ]
+   ],
+   [
+    "What a deal would have needed",
     [
      {
       "table": {
@@ -7409,11 +7425,12 @@
     ]
    ],
    [
-    "Timing",
+    "How the talks unfolded",
     [
      "No timetable has been announced by either company. In October Bloomberg reported a push to announce a deal in the first half of 2027. On 12 November Bloomberg reported, citing people familiar with the matter, that talks were progressing and a deal could be announced as soon as December, with early 2027 also discussed; the boards and advisers are negotiating how many SpaceX shares Tesla investors would receive and how the merged company would be governed. Neither company commented. Our numbers on what an all-share deal would mean are in [SpaceX and Tesla merger talks: the exchange ratio](/articles/spacex-tesla-merger-talks-december-exchange-ratio).",
      "On Sunday 29 November The Wall Street Journal reported, citing people familiar with the talks, that the two companies could agree an all-stock merger by the end of 2026 or soon after. Under the structure being discussed, Tesla would become a SpaceX subsidiary and keep its brand, and Tesla shareholders would receive SpaceX shares (as reported by Startup Fortune). Some of those involved had hoped to have terms by Tesla's annual meeting on Thursday 3 December, but no merger proposal is on that ballot. SPCX closed up 3.24% at $137.92 on 30 November, back above its $135 IPO price (Gotrade). How control would split in a merged group is in [SpaceX-Tesla merger: committees and Musk's voting control](/articles/spacex-tesla-merger-committees-musk-voting-control).",
-     "Tesla did not add anything on its own Q3 call on 21 October. Musk said: \"I think I said everything that should be said yesterday.\""
+     "Tesla did not add anything on its own Q3 call on 21 October. Musk said: \"I think I said everything that should be said yesterday.\"",
+     "Tesla's chair said on Thursday 3 December that talks were \"making progress\" but there was no agreement \"and we cannot guarantee that we will\". Four days later both companies said the talks were over."
     ]
    ],
    [
@@ -7426,23 +7443,43 @@
   ],
   "faq": [
    [
-    "Has a SpaceX and Tesla merger been agreed?",
-    "No. Both companies have special committees of independent directors negotiating, but no terms have been announced. The Wall Street Journal reported on 29 November that a deal could be agreed by the end of 2026 or soon after."
+    "Are SpaceX and Tesla still merging?",
+    "No. Both companies said on 7 December 2026 that they had ended talks after failing to agree on price and other terms, including valuation, and both dissolved their special committees."
    ],
    [
-    "Does Elon Musk get a vote on a SpaceX and Tesla merger?",
-    "Yes, at SpaceX. Musk says he is staying out of the committee talks, but SpaceX's filing says any combination would need the approval of its controlling shareholder, which is Musk."
+    "Why did the SpaceX and Tesla merger talks fail?",
+    "Both filings point to price. SpaceX said the parties could not agree on price and other terms; Tesla said they could not agree on terms including valuation. CNBC reported the talks included a possible 10% to 30% premium for Tesla shares, but no figure within that range was agreed."
    ],
    [
-    "What would Tesla shareholders need to approve?",
-    "Musk said a deal would need a vote of 50% of all Tesla shares, not just those that vote. He beneficially owns 19.8% of Tesla."
+    "How did SpaceX and Tesla shares react?",
+    "On 7 December Tesla fell 10.36% to $368.12 and SPCX fell 2.89% to $128.20, below its $135 IPO price."
    ],
    [
-    "When could a SpaceX and Tesla merger be announced?",
-    "There is no official timetable. Bloomberg reported on 12 November that a deal could be announced as soon as December, and The Wall Street Journal reported on 29 November that an all-stock merger could be agreed by the end of 2026 or soon after. No merger proposal is on the ballot at Tesla's 3 December annual meeting."
+    "Could SpaceX and Tesla restart merger talks?",
+    "Neither filing rules it out, but both special committees have been dissolved and Tesla has ended its advisers' engagements, so there is no process under way."
    ]
   ],
   "sources": [
+   [
+    "SpaceX Form 8-K: special committee discontinues evaluation of a combination with Tesla (7 December 2026)",
+    "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm"
+   ],
+   [
+    "Tesla Form 8-K: discussions on a potential business combination terminated (7 December 2026)",
+    "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+   ],
+   [
+    "CNBC: SpaceX and Tesla terminate merger talks after valuation clash (7 December 2026)",
+    "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+   ],
+   [
+    "Gotrade: SpaceX stock falls 2.9% for third straight session (7 December 2026 close)",
+    "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-8-2026/"
+   ],
+   [
+    "Motley Fool: Why SpaceX stock is down today (4 December 2026)",
+    "https://www.fool.com/investing/2026/12/04/why-spacex-stock-is-down-today/"
+   ],
    [
     "Reuters via U.S. News: SpaceX says potential Tesla merger would need Elon Musk's approval (22 October 2026)",
     "https://money.usnews.com/investing/news/articles/2026-10-22/spacex-says-tesla-merger-would-need-musks-approval"
@@ -9213,6 +9250,203 @@
    [
     "QQQ price history (Yahoo Finance)",
     "https://finance.yahoo.com/quote/QQQ/history/"
+   ]
+  ]
+ },
+ {
+  "slug": "why-has-planet-labs-stock-fallen",
+  "title": "Why has Planet Labs stock fallen?",
+  "summary": "Planet Labs closed at $10.75 on 7 December, 79% below its $51.40 close on 28 May, after a $1.5B share sale programme, a sector sell-off after the SpaceX IPO and soft Q3 guidance. Revenue guidance has been raised twice: on our sums the business is now valued at about 8.3 times this year's revenue.",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "tickers": [
+   "PL",
+   "BKSY",
+   "SATL"
+  ],
+  "sections": [
+   [
+    "The short answer",
+    [
+     "[Planet Labs](/stocks/pl) closed at $10.75 on Monday 7 December, down 4.95% on the day and 79% below its record close of $51.40 on 28 May. The fall came in stages rather than on one piece of bad news, and the business itself has kept growing.",
+     {
+      "list": [
+       "5 June: shares fell about a quarter after Planet filed a $1.5B at-the-market share sale programme alongside its Q1 results, raising dilution worries, on the same day space stocks sold off when S&P Global kept its index rules unchanged.",
+       "June onwards: SpaceX's IPO pulled money out of smaller space names. Trefis puts Planet's value at 31.5 times trailing sales on 30 June and 13.6 times by 11 November; BlackSky fell 38% and Satellogic 61% over the same six months.",
+       "September: Q2 revenue beat forecasts, but Planet guided Q3 revenue to $101M to $105M, below Q2's $116.1M and below analyst forecasts of about $114.5M, because a Swedish satellite handover was booked in Q2.",
+       "Late November and December: further falls with no company news, including 7.2% on 4 December as Earth observation peers BlackSky and Satellogic also dropped."
+      ]
+     },
+     "Planet reports fiscal Q3 results on Thursday 10 December; our [Planet Labs earnings preview](/earnings-preview/pl) has the date and what the market expects."
+    ]
+   ],
+   [
+    "Orbit Alpha view: the business grew while the price paid for it collapsed",
+    [
+     "Planet's own forecasts have gone up, not down. Its revenue guidance for the year to January 2027 was $415M to $440M in March, $425M to $441M in June and $430M to $441M in September. Q2 revenue grew 58% to $116.1M, and adjusted EBITDA was positive at $13.9M. Almost all of the 79% fall is therefore a fall in the multiple investors will pay, not in the numbers the company reports.",
+     {
+      "table": {
+       "head": [
+        "Measure",
+        "Figure",
+        "Basis"
+       ],
+       "rows": [
+        [
+         "Close, 7 December",
+         "$10.75",
+         "Orbit Alpha quote data"
+        ],
+        [
+         "Market value",
+         "about $4.00B",
+         "Orbit Alpha quote data"
+        ],
+        [
+         "Cash and short-term investments, 31 July",
+         "$865.4M",
+         "Planet Q2 FY2027 results"
+        ],
+        [
+         "Convertible notes due 2030 (principal)",
+         "$460M",
+         "Planet, September 2025"
+        ],
+        [
+         "Enterprise value",
+         "about $3.60B",
+         "Our calculation: $4.00B - $865.4M + $460M"
+        ],
+        [
+         "Enterprise value / FY2027 revenue guidance midpoint ($435.5M)",
+         "about 8.3x",
+         "Our calculation"
+        ],
+        [
+         "Enterprise value / backlog ($814.9M)",
+         "about 4.4x",
+         "Our calculation"
+        ],
+        [
+         "Market value / cash and investments",
+         "about 4.6x",
+         "Our calculation"
+        ],
+        [
+         "Fall from 28 May close ($51.40)",
+         "79%",
+         "Our calculation"
+        ],
+        [
+         "Fall since the 3 September close before Q2 results ($18.35)",
+         "41%",
+         "Our calculation"
+        ]
+       ]
+      }
+     },
+     "Two numbers explain why the market is cautious despite the guidance. First, backlog shrank: it was over $906M at 30 April and $814.9M at 31 July, down about $91M or 10% in a quarter, on our calculation. Revenue was recognised faster than new orders arrived, partly because of the Swedish handover. Second, the year now rests on Q4. With $210.2M booked in the first half and Q3 guided to $101M to $105M, hitting the full-year range needs Q4 revenue of about $115M to $130M on our sums, 32% to 50% above the $86.8M of Q4 last year. Management says quarterly revenue will swing with the timing of large satellite handovers, so one late contract can move a quarter.",
+     "What the price already reflects: at about 8.3 times this year's revenue, investors are paying for growth that holds up, but far less than in June. The 10 December results will show whether backlog has rebuilt and whether Q4 still looks within reach."
+    ]
+   ],
+   [
+    "How the share sale programme and convertible notes change the picture",
+    [
+     "Planet raised about $120M in Q2 by selling stock through its at-the-market programme at an average net price of $31.95, about 3.8M shares on our calculation. That was well timed: raising the same sum at $10.75 would take about 11.2M shares. The cost of the programme now is the overhang. If the roughly $1.38B left (assuming the $122.4M sold in the first half came from the $1.5B programme and none since) were all sold at $10.75, it would mean about 128M new shares, around a third of the roughly 372M implied by today's market value. Nothing says Planet will use it all, and with $865.4M of cash and investments it has no pressing need to, but the size of the facility caps how far buyers are willing to bid.",
+     "The convertible notes matter less than they look. The $460M of 0.50% notes due 2030 convert at about $11.95 a share, roughly 38.5M shares or about 10% of the share count on our calculation. The stock is about 10% below that price, so the notes are currently debt, not equity. Planet also bought capped calls that offset dilution from conversion up to a share price of $18.04."
+    ]
+   ],
+   [
+    "What it means for other Earth observation stocks",
+    [
+     "Planet's fall is part of a sector-wide derating. On 4 December, a day with no Planet news, [BlackSky](/stocks/bksy) fell 7.7% and [Satellogic](/stocks/satl) 10.8%, alongside Planet's 7.2%. That BlackSky dropped the same week it announced the US National Reconnaissance Office had tripled its base imagery subscription shows how far sentiment, rather than contracts, is driving these stocks. For the wider picture, see [why Rocket Lab stock is down in 2026](/articles/why-is-rocket-lab-stock-down-in-2026), where the same rotation into SpaceX halved the revenue multiple, and the [space stocks cash runway](/space-stocks/cash-runway) table."
+    ]
+   ],
+   [
+    "What to watch",
+    [
+     {
+      "list": [
+       "Fiscal Q3 results on Thursday 10 December: revenue against the $101M to $105M guidance, and whether adjusted EBITDA lands within the guided loss of $1M to $6M.",
+       "Backlog: whether it rises from $814.9M, the clearest sign new orders are replacing revenue already booked.",
+       "Any change to full-year guidance of $430M to $441M, and the Q4 revenue it implies.",
+       "How much stock Planet has sold under the $1.5B programme since July, which the quarterly filing will show.",
+       "The share price against $11.95, the notes' conversion price, and $18.04, where the capped call protection ends."
+      ]
+     }
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "How far has Planet Labs stock fallen?",
+    "It closed at $10.75 on 7 December 2026, 79% below its record close of $51.40 on 28 May and 41% below its $18.35 close on 3 September, before its Q2 results."
+   ],
+   [
+    "Is Planet Labs still growing?",
+    "Yes. Q2 revenue rose 58% to $116.1M and Planet raised its full-year revenue guidance twice, to $430M to $441M. But it guided Q3 revenue lower, to $101M to $105M, and backlog fell from over $906M to $814.9M between April and July."
+   ],
+   [
+    "Is Planet Labs diluting shareholders?",
+    "It filed a $1.5B at-the-market share sale programme in June and sold about $120M of stock in Q2 at an average net $31.95. Its $460M of convertible notes convert at about $11.95 a share, above today's price, with capped calls limiting dilution up to $18.04."
+   ],
+   [
+    "When does Planet Labs report next?",
+    "Fiscal Q3 results are due on Thursday 10 December 2026. See the [Planet Labs earnings preview](/earnings-preview/pl)."
+   ]
+  ],
+  "sources": [
+   [
+    "Planet Q2 fiscal 2027 results, Exhibit 99.1 (3 September 2026)",
+    "https://www.sec.gov/Archives/edgar/data/0001836833/000119312526381874/pl-ex99_1.htm"
+   ],
+   [
+    "Planet Q1 fiscal 2027 results (4 June 2026)",
+    "https://investors.planet.com/news/news-details/2026/Planet-Reports-Financial-Results-for-First-Quarter-of-Fiscal-Year-2027/default.aspx"
+   ],
+   [
+    "Planet Q4 and fiscal 2026 results (19 March 2026)",
+    "https://s29.q4cdn.com/903184914/files/doc_earnings/2026/q4/earnings-result/PL-Q4-26-Press-Release.pdf"
+   ],
+   [
+    "Planet: closing of $460M 0.50% convertible senior notes due 2030 (12 September 2025)",
+    "https://investors.planet.com/news/news-details/2025/Planet-Announces-Closing-of-Private-Upsized-Offering-of-460000000-of-0-50-Convertible-Senior-Notes-Due-2030/default.aspx"
+   ],
+   [
+    "Benzinga: Why is Planet Labs stock sinking Friday ($1.5B ATM programme, 5 June 2026)",
+    "https://cdn3.benzinga.com/trading-ideas/movers/26/06/53036507/why-is-planet-labs-stock-sinking-friday"
+   ],
+   [
+    "Trefis: What is driving the fall in Planet Labs stock? (12 November 2026)",
+    "https://www.trefis.com/stock/pl/articles/624561/what-is-driving-the-fall-in-planet-labs-stock/2026-11-12"
+   ],
+   [
+    "Trefis: The dates that matter most for Planet Labs stock (24 November 2026)",
+    "https://www.trefis.com/stock/pl/articles/628294/the-dates-that-matter-most-for-planet-labs-stock/2026-11-24"
+   ],
+   [
+    "Trefis: What just happened to Planet Labs stock? (7 December 2026)",
+    "https://trefis.com/stock/pl/articles/631853/what-just-happened-to-planet-labs-stock/2026-12-07"
+   ],
+   [
+    "24/7 Wall St.: Planet Labs rallies as record revenue overrides soft Q3 guidance (4 September 2026)",
+    "https://247wallst.com/investing/2026/09/04/planet-labs-rallies-10-as-record-revenue-overrides-soft-q3-guidance/"
+   ],
+   [
+    "StockStory: Planet Labs Q2 deep dive (4 September 2026)",
+    "https://stockstory.org/us/stocks/nyse/pl/news/earnings-call/pl-q2-deep-dive-strong-revenue-driven-by-defense-guidance-falls-short-of-expectations"
+   ],
+   [
+    "SpaceQ: The weekly close, 4 December 2026 (BlackSky NRO renewal)",
+    "https://spaceq.ca/the-weekly-close-december-4-2026/"
+   ],
+   [
+    "Motley Fool: Planet Labs is down from its high and won a European Space Agency pilot (23 November 2026)",
+    "https://www.fool.com/investing/2026/11/23/planet-labs-is-down-68-from-its-high-and-just-won/"
+   ],
+   [
+    "Orbit Alpha quote data: PL",
+    "https://www.orbitalpha.cloud/api/quote?ticker=PL"
    ]
   ]
  }
