@@ -54,7 +54,7 @@ export function buildSpaceX(ctx) {
     { date: dayN(120), what: "Day 120", n: 328.4e6, pct: "7%", move: "+1%" },
     { date: dayN(135), what: "Day 135", n: 328.4e6, pct: "7%", move: "-0.4%" },
     { date: q3, what: "Second full trading day after Q3 results", n: 1.3e9, pct: "28%", q3: true, move: "-9%" },
-    { date: dayN(180), what: "Day 180: lock-up expires", n: 798e6, pct: "Remaining 17%", approx: true },
+    { date: dayN(180), what: "Day 180: lock-up expires", n: 798e6, pct: "Remaining 17%", approx: true, move: "+5%" },
   ].map((t) => ({ ...t, trade: t.date ? tradingOnOrAfter(t.date) : null }));
   const status = (t) => (!t.trade ? "Date not yet set" : t.trade < today ? "Released" : t.trade === today ? "Today" : "Upcoming");
   const next = TRANCHES.filter((t) => t.trade && t.trade >= today).sort((a, b) => a.trade.localeCompare(b.trade))[0] || null;
@@ -179,12 +179,12 @@ ${sources([
 
   /* ═══ Page 2: Lockup calendar ═══════════════════════════════════════════════ */
   const lockFaq = faq([
-    ["When does the SpaceX lockup expire?", "The main 180-day lock-up for employees and most pre-IPO investors ends on 8 December 2026. A group of large holders and Elon Musk are under a longer lock-up that runs into mid-2027."],
+    ["When does the SpaceX lockup expire?", `The main 180-day lock-up for employees and most pre-IPO investors ${today >= "2026-12-08" ? "expired" : "expires"} on 8 December 2026. A group of large holders and Elon Musk are under a longer lock-up that runs into mid-2027.`],
     ["How many SpaceX shares unlock after Q3 earnings?", `Up to 1.3 billion shares, 28% of the shares under the main lock-up, become free to sell at the start of the second full trading day after SpaceX reports third-quarter results.${q3Row.trade ? (q3Firm ? ` SpaceX reports Q3 results after the close on ${fmtDate(q3Src.date)}, so the release is on ${fmtDate(q3Row.trade)}.` : ` On the expected results date that would be ${fmtDate(q3Row.trade)}.`) : " SpaceX had not confirmed the results date at the last update."}`],
     ["When can Elon Musk sell SpaceX stock?", `Not before ${fmtDate(musk)}. Musk's lock-up lasts 366 days from the IPO pricing on 11 June 2026, with no early release of any kind. Day 366 is ${fmtDate(dayN(366))}, a ${weekday(dayN(366)) === 6 ? "Saturday" : "weekday"}, so the first trading day he could sell is ${fmtDate(musk)}.`],
     ["How can I get told about SpaceX lock-up releases?", "Orbit Alpha's free Sunday briefing covers each SpaceX lock-up release: what unlocks that week, insider sales filed with the SEC and how SPCX traded. Sign up at orbitalpha.cloud/newsletter; choosing Follow SPCX tags your subscription to SpaceX."],
     ["Does a lockup expiry mean insiders will sell?", "No. An unlock gives holders permission to sell, not an obligation. Many employees and investors keep their shares, and sales by directors and officers show up afterwards in Form 4 filings, often after a Form 144 notice."],
-    ["What happened to SPCX stock on past unlock days?", "Moves were mixed: up about 6% on the first release on 6 August, down about 4% on 20 August and 9 September, roughly flat on 24 September, up about 1% on 9 October and down about 9% on 22 October, the largest release, a day after shares rose about 8% on Q3 results, and down about 0.4% on 26 October. Across the first five releases the stock rose about 50%, from around $108 before the first one to about $163. After the 22 October release it closed at about $145, about 34% above that starting level, and on 26 October it closed at about $147, about 36% above."],
+    ["What happened to SPCX stock on past unlock days?", "Moves were mixed: up about 6% on the first release on 6 August, down about 4% on 20 August and 9 September, roughly flat on 24 September, up about 1% on 9 October and down about 9% on 22 October, the largest release, a day after shares rose about 8% on Q3 results, and down about 0.4% on 26 October. On 8 December, the day the main lock-up expired, it rose about 5% to about $135, with the last of the main pool free to sell after that day's close. Across the first five releases the stock rose about 50%, from around $108 before the first one to about $163. After the 22 October release it closed at about $145, about 34% above that starting level, and on 26 October it closed at about $147, about 36% above."],
   ]);
   const lockPage = page("/spacex-stock/lockup-calendar", "SpaceX lockup calendar",
     `<p>Most SpaceX shares were not sold in the IPO. They belong to employees, early investors and Elon Musk, who agreed not to sell for a set period. Instead of releasing everything on one date, SpaceX's lock-up frees the shares in stages, some on fixed days counted from the IPO pricing on 11 June 2026 and some two trading days after quarterly results. This page lists every release with its date and share count, taken from the IPO prospectus.</p>
@@ -205,7 +205,7 @@ ${list([
 ${readNextHtml({ ticker: "SPCX", profiles: ctx.profiles, esc, placement: "lockup-calendar" })}
 ${brokerBoxHtml({ ticker: "SPCX", name: "SpaceX", placement: "lockup-calendar", esc, tools: true })}
 <h2>When can Elon Musk sell SpaceX shares?</h2>
-<p>Elon Musk and a group of large shareholders, together holding about 7.8 billion shares (more than 63% of the shares outstanding before the IPO), agreed to stricter terms that run beyond December. Musk himself gets no early release at all.</p>
+<p>Elon Musk and a group of large shareholders, together holding about 7.8 billion shares (more than 63% of the shares outstanding before the IPO), agreed to stricter terms that run into 2027. Musk himself gets no early release at all.</p>
 ${table(["Date", "Trigger", "What is released"], EXTENDED.map((x) => [x.date ? `${fmtDate(x.date)}${tradingOnOrAfter(x.date) !== x.date ? ` (trades ${short(tradingOnOrAfter(x.date))})` : ""}` : "Depends on results date", esc(x.when), esc(x.release)]))}
 <p>Musk's lock-up ends after the close of trading on day 366, ${fmtDate(dayN(366))}, so the first day he could sell is ${fmtDate(musk)}. He holds his stake mostly in ten-vote Class B shares; any Class B shares sold to outside investors convert into one-vote Class A shares.</p>
 <h2>Have SpaceX insiders sold shares since the unlocks began?</h2>
@@ -213,7 +213,7 @@ ${table(["Date", "Trigger", "What is released"], EXTENDED.map((x) => [x.date ? `
 ${salesHtml}
 <p>Employees who are not officers and venture investors below 10% do not file Form 4s, so most lock-up selling never appears by name. Volume on release days is the better guide to how much stock is changing hands.</p>
 <h2>Why do lock-up releases matter for SPCX stock?</h2>
-<p>A release adds shares that can be sold, and the stock often drifts lower in the days before a large one as traders position for extra supply. What actually happens depends on how many holders choose to sell, which is why SPCX has risen on some release days and fallen on others. The Q3 tranche is the largest of 2026, more than four times the size of the day-90 release, and the 8 December expiry frees the rest of the main pool.</p>
+<p>A release adds shares that can be sold, and the stock often drifts lower in the days before a large one as traders position for extra supply. What actually happens depends on how many holders choose to sell, which is why SPCX has risen on some release days and fallen on others. The Q3 tranche is the largest of 2026, more than four times the size of the day-90 release, and the 8 December expiry ${today >= "2026-12-08" ? "freed" : "frees"} the rest of the main pool.</p>
 <p>For context: SpaceX has about 13.6 billion shares outstanding, so the main lock-up pool is roughly a third of the company, while the extended group, led by Musk, holds most of the rest.</p>
 <p>How other recent space IPOs traded when their lock-ups ended, including HawkEye 360, York Space Systems and Firefly, is on the <a href="/space-stocks/lockup-expirations">space stock lock-up expirations</a> page. Every space listing since 2025 and its return since IPO: <a href="/space-stocks/ipos">space IPOs</a>.</p>
 ${lockFaq.html}
@@ -225,6 +225,7 @@ ${sources([
       ["https://www.fool.com/investing/2026/10/13/spacex-stock-has-climbed-about-50-through-6-insider-share-unlocks-the-biggest-is-still-ahead/", "The Motley Fool: SpaceX stock through six insider share unlocks"],
       ["https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001181412&type=4&owner=include", "SpaceX Form 4 filings, SEC EDGAR"],
       ["https://stockanalysis.com/stocks/spcx/history/", "StockAnalysis: SPCX daily price history"],
+      ["https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d", "MarketWatch: up to 797.6 million SpaceX shares unlock after the close on 8 December"],
     ])}
 <p class="oa-note">Release dates and share counts are from the IPO prospectus as reported by the sources above; share counts are maximums. Live figures and filings as of ${fmtDate(asOf)}, refreshed whenever the site updates. Orbit Alpha is information, not investment advice.</p>`,
     [lockFaq.ld, {
