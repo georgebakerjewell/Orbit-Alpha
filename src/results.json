@@ -2346,5 +2346,117 @@
         "https://finance.yahoo.com/quote/SPCE/"
       ]
     ]
+  },
+  {
+    "slug": "pl-q3-2027",
+    "ticker": "PL",
+    "quarter": "Q3 FY2027",
+    "period": "the three months to 31 October 2026",
+    "reported": "2026-12-10",
+    "headline": "Revenue up 32% to $107.1M, largest-ever €450M deal signed",
+    "summary": "Planet Labs grew revenue 32% to $107.1M in the quarter to 31 October 2026, with adjusted EBITDA of $9.3M and a net loss of $16.8M, down from $59.2M. It guided Q4 revenue to $113M to $118M and signed a €450M contract expansion after the quarter ended.",
+    "metrics": [
+      [
+        "Revenue",
+        "$107.1M",
+        "up 32% from $81.3M"
+      ],
+      [
+        "Gross margin",
+        "58%",
+        "from 57%"
+      ],
+      [
+        "Non-GAAP gross margin",
+        "61%",
+        "from 60%"
+      ],
+      [
+        "Net loss",
+        "$16.8M",
+        "from $59.2M"
+      ],
+      [
+        "Adjusted EBITDA",
+        "$9.3M",
+        "from $5.6M"
+      ],
+      [
+        "EPS (GAAP / non-GAAP)",
+        "-$0.05 / $0.01",
+        "GAAP from -$0.19"
+      ],
+      [
+        "Remaining performance obligations",
+        "$715.4M",
+        "45% due in the next 12 months"
+      ],
+      [
+        "Backlog",
+        "$778.1M",
+        "excludes €450.8M expansion signed after quarter end"
+      ],
+      [
+        "Recurring share of ACV",
+        "98%",
+        "at 31 October 2026"
+      ],
+      [
+        "Cash, equivalents and short-term investments",
+        "$784.6M",
+        "up 16% on a year earlier"
+      ],
+      [
+        "Operating cash flow, nine months",
+        "$27.1M",
+        "from $113.7M"
+      ],
+      [
+        "Adjusted free cash flow, nine months",
+        "-$34.7M",
+        "year to date"
+      ]
+    ],
+    "points": [
+      "Signed a €450M multi-year contract expansion with a European defence and intelligence customer last week, the largest deal in Planet's history; it is not in Q3 RPO or backlog.",
+      "Won a prime seven-figure US Navy contract for satellite data over open-ocean areas of the Pacific.",
+      "Launched 20 satellites across 2 launches, including Pelican-12, its first commercial-ready 30cm-capable Pelican, and the first demo satellite for Google's Project Suncatcher.",
+      "Opened its Berlin satellite factory, which can scale to up to 60 satellites a year; the first Berlin-built Pelicans are due to launch in 2027.",
+      "Signed multi-launch agreements with Stoke Space and Exolaunch, and opened its Planet AI app to all users under a freemium model."
+    ],
+    "guidance": "For Q4 (to 31 January 2027) Planet expects revenue of $113M to $118M, non-GAAP gross margin of 59% to 61% and adjusted EBITDA of $1M to $6M. For fiscal 2027 it expects revenue of $430M to $435M and adjusted EBITDA of $23M to $28M.",
+    "reaction": "Shares were down about 16.8% at $10.28 in after-hours trading at 18:11 ET (23:11 UK) on 10 December, against a $12.36 close, per Yahoo Finance.",
+    "faq": [
+      [
+        "What is Planet Labs' Q4 FY2027 guidance?",
+        "Planet expects Q4 revenue of $113M to $118M, non-GAAP gross margin of 59% to 61% and adjusted EBITDA of $1M to $6M. Full-year revenue guidance is $430M to $435M; with $317.3M booked in the first nine months, Q4 guidance implies $430.3M to $435.3M for the year (our calculation)."
+      ],
+      [
+        "How much cash does Planet Labs have?",
+        "$784.6M in cash, cash equivalents and short-term investments at 31 October 2026, up 16% on a year earlier. Operating cash flow was $27.1M for the first nine months of the fiscal year, and adjusted free cash flow was -$34.7M."
+      ],
+      [
+        "What is Planet's €450 million contract?",
+        "A multi-year contract expansion with a European defence and intelligence customer for dedicated satellite capacity, data and analytics, signed in early December. The company called it the largest deal in its history. It closed after the quarter ended, so it is not included in the $715.4M of RPO or $778.1M of backlog."
+      ]
+    ],
+    "sources": [
+      [
+        "Planet Reports Financial Results for Third Quarter of Fiscal Year 2027 (Planet investor relations)",
+        "https://investors.planet.com/news/news-details/2026/Planet-Reports-Financial-Results-for-Third-Quarter-of-Fiscal-Year-2027/default.aspx"
+      ],
+      [
+        "Planet Labs Form 8-K, 10 December 2026 (SEC EDGAR)",
+        "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/0001193125-26-493171-index.htm"
+      ],
+      [
+        "Planet Labs Stock Tumbles Despite Q3 Beats, Largest Contract Win Ever (Benzinga)",
+        "https://www.benzinga.com/markets/earnings/26/12/64061712/pl-q3-fy26-earnings"
+      ],
+      [
+        "Planet Labs quote (Yahoo Finance)",
+        "https://finance.yahoo.com/quote/PL/"
+      ]
+    ]
   }
 ]
