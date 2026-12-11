@@ -9256,9 +9256,9 @@
  {
   "slug": "why-has-planet-labs-stock-fallen",
   "title": "Why has Planet Labs stock fallen?",
-  "summary": "Planet Labs closed at $10.75 on 7 December, 79% below its $51.40 close on 28 May, after a $1.5B share sale programme, a sector sell-off after the SpaceX IPO and soft Q3 guidance. Revenue guidance has been raised twice: on our sums the business is now valued at about 8.3 times this year's revenue.",
+  "summary": "Planet Labs closed at $10.75 on 7 December, 79% below its $51.40 close on 28 May, after a $1.5B share sale programme, a sector sell-off after the SpaceX IPO and soft guidance. On our sums the business was valued at about 8.3 times this year's revenue; Q3 then beat but backlog fell to $778.1M.",
   "published": "2026-12-08",
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "tickers": [
    "PL",
    "BKSY",
@@ -9277,7 +9277,7 @@
        "Late November and December: further falls with no company news, including 7.2% on 4 December as Earth observation peers BlackSky and Satellogic also dropped."
       ]
      },
-     "Planet reports fiscal Q3 results on Thursday 10 December; our [Planet Labs earnings preview](/earnings-preview/pl) has the date and what the market expects."
+     "Planet reported fiscal Q3 results after the close on Thursday 10 December: revenue rose 32% to $107.1M, above its $101M to $105M guidance, and it signed a €450M contract expansion after the quarter, but it trimmed the top of its full-year revenue range to $430M to $435M and backlog fell again to $778.1M. The shares closed at $12.36 that day and were indicated at $10.40 after hours. Details are on the [Planet Q3 FY2027 results page](/results/pl-q3-2027)."
     ]
    ],
    [
@@ -9346,7 +9346,7 @@
       }
      },
      "Two numbers explain why the market is cautious despite the guidance. First, backlog shrank: it was over $906M at 30 April and $814.9M at 31 July, down about $91M or 10% in a quarter, on our calculation. Revenue was recognised faster than new orders arrived, partly because of the Swedish handover. Second, the year now rests on Q4. With $210.2M booked in the first half and Q3 guided to $101M to $105M, hitting the full-year range needs Q4 revenue of about $115M to $130M on our sums, 32% to 50% above the $86.8M of Q4 last year. Management says quarterly revenue will swing with the timing of large satellite handovers, so one late contract can move a quarter.",
-     "What the price already reflects: at about 8.3 times this year's revenue, investors are paying for growth that holds up, but far less than in June. The 10 December results will show whether backlog has rebuilt and whether Q4 still looks within reach."
+     "What the price already reflects: at about 8.3 times this year's revenue on 7 December, investors were paying for growth that holds up, but far less than in June. The 10 December results answered part of the question: Q3 beat guidance, but backlog before the €450M deal fell a further $36.8M, about 4.5%, to $778.1M (our calculation from $814.9M), and the full-year range now implies Q4 revenue of $113M to $118M, the low end of what the old range needed."
     ]
    ],
    [
@@ -9367,10 +9367,9 @@
     [
      {
       "list": [
-       "Fiscal Q3 results on Thursday 10 December: revenue against the $101M to $105M guidance, and whether adjusted EBITDA lands within the guided loss of $1M to $6M.",
-       "Backlog: whether it rises from $814.9M, the clearest sign new orders are replacing revenue already booked.",
-       "Any change to full-year guidance of $430M to $441M, and the Q4 revenue it implies.",
-       "How much stock Planet has sold under the $1.5B programme since July, which the quarterly filing will show.",
+       "Whether the €450M contract expansion, signed after Q3 and not yet in backlog, lifts backlog above $814.9M in the Q4 report.",
+       "Q4 revenue against the $113M to $118M guidance and adjusted EBITDA against $1M to $6M.",
+       "How much stock Planet has sold under the $1.5B programme, which the quarterly filing shows.",
        "The share price against $11.95, the notes' conversion price, and $18.04, where the capped call protection ends."
       ]
      }
@@ -9384,18 +9383,22 @@
    ],
    [
     "Is Planet Labs still growing?",
-    "Yes. Q2 revenue rose 58% to $116.1M and Planet raised its full-year revenue guidance twice, to $430M to $441M. But it guided Q3 revenue lower, to $101M to $105M, and backlog fell from over $906M to $814.9M between April and July."
+    "Yes. Q3 revenue rose 32% to $107.1M, above guidance, and Planet expects $430M to $435M for the year to January 2027. But backlog fell from over $906M at 30 April to $778.1M at 31 October, before a €450M contract expansion signed after the quarter."
    ],
    [
     "Is Planet Labs diluting shareholders?",
     "It filed a $1.5B at-the-market share sale programme in June and sold about $120M of stock in Q2 at an average net $31.95. Its $460M of convertible notes convert at about $11.95 a share, above today's price, with capped calls limiting dilution up to $18.04."
    ],
    [
-    "When does Planet Labs report next?",
-    "Fiscal Q3 results are due on Thursday 10 December 2026. See the [Planet Labs earnings preview](/earnings-preview/pl)."
+    "When did Planet Labs last report?",
+    "Fiscal Q3 results came out on 10 December 2026. See the [Planet Q3 FY2027 results](/results/pl-q3-2027) and, for the next report, the [Planet Labs earnings preview](/earnings-preview/pl)."
    ]
   ],
   "sources": [
+   [
+    "Planet reports financial results for the third quarter of fiscal year 2027 (10 December 2026)",
+    "https://investors.planet.com/news/news-details/2026/Planet-Reports-Financial-Results-for-Third-Quarter-of-Fiscal-Year-2027/default.aspx"
+   ],
    [
     "Planet Q2 fiscal 2027 results, Exhibit 99.1 (3 September 2026)",
     "https://www.sec.gov/Archives/edgar/data/0001836833/000119312526381874/pl-ex99_1.htm"
@@ -9447,6 +9450,208 @@
    [
     "Orbit Alpha quote data: PL",
     "https://www.orbitalpha.cloud/api/quote?ticker=PL"
+   ]
+  ]
+ },
+ {
+  "slug": "when-will-amazon-globalstar-deal-close",
+  "title": "When will the Amazon Globalstar deal close?",
+  "summary": "Amazon and Globalstar expect to close in 2027; the FCC and US antitrust steps are done, but foreign approvals and HIBLEO-4 satellite milestones remain. On our sums the 40% cash, 60% stock floor is worth $83.37 a share, yet GSAT trades at $86.29, pricing in about 70% cash.",
+  "published": "2026-12-11",
+  "updated": "2026-12-11",
+  "tickers": [
+   "GSAT"
+  ],
+  "sections": [
+   [
+    "The short answer",
+    [
+     "In 2027, and not on a date anyone has announced. Amazon and Globalstar say they \"currently expect\" the mergers to complete in 2027. The merger agreement's outside date is 13 April 2027, and it extends automatically to 13 October 2027 and then 13 April 2028 if the only conditions left are regulatory approvals or the HIBLEO-4 and C-3 satellite conditions.",
+     {
+      "table": {
+       "head": [
+        "Step",
+        "Status",
+        "Source"
+       ],
+       "rows": [
+        [
+         "Shareholder approval",
+         "Done: written consent from holders of about 57.6% of shares on 13 April 2026, so there is no public vote",
+         "Information statement, 18 August 2026"
+        ],
+        [
+         "US antitrust (HSR)",
+         "Done: waiting period expired 17 July 2026",
+         "Information statement"
+        ],
+        [
+         "FCC licence transfer",
+         "Done: approved 27 October 2026",
+         "FCC"
+        ],
+        [
+         "Other approvals",
+         "Pending as far as the filings show: foreign merger and investment reviews, France's ANFR and ARCEP and French ministries, and authorisations for the C-3 system",
+         "Information statement and Form S-4"
+        ],
+        [
+         "HIBLEO-4 replacement satellites",
+         "First eight launched 15 August 2026; second batch of nine on Falcon 9 listed for no earlier than December 2026, with trackers showing 31 December as a placeholder",
+         "[Launch page](/launches/globalstar-hibleo-4-second-launch)"
+        ],
+        [
+         "Cash or stock election",
+         "Form not yet announced as far as we found; deadline is three business days before closing",
+         "OCC memo 59686"
+        ]
+       ]
+      }
+     },
+     "The satellites are the condition to watch. Amazon's obligation to close depends on Globalstar achieving \"certain milestones relating to the launch and operation of HIBLEO-4 replacement satellites\". The filings do not spell out the milestones, but a launch of the second batch is the obvious next one, and missing operational milestones is one of the reasons the outside date can roll to October 2027."
+    ]
+   ],
+   [
+    "Orbit Alpha view: GSAT trades above the deal's floor",
+    [
+     "Each Globalstar share becomes $90 in cash or Amazon stock, but two things cut the real figure. First, the stock leg is a fixed 0.3210 Amazon shares unless Amazon's 20-day average price before closing is $280.38 or more; at Amazon's $249.89 close on 10 December it is worth $80.21. Second, Globalstar owes Apple a payment for missed C-3 system milestones, payable only if the deal closes and deducted from both legs. It was about $97M at the last update, which is about $0.75 a share across 128,598,125 shares (our calculation).",
+     "Cash is capped at 40% of shares. If every holder elects cash, each receives 40% cash and 60% stock, which is the worst realistic outcome for someone electing cash. That floor was worth $83.37 on 10 December. Globalstar closed at $86.29, 3.5% above it.",
+     {
+      "table": {
+       "head": [
+        "Scenario, 10 December prices",
+        "Value per GSAT share",
+        "Versus $86.29 close"
+       ],
+       "rows": [
+        [
+         "Cash, after the ~$0.75 Apple deduction",
+         "$89.25",
+         "+3.4%"
+        ],
+        [
+         "All stock: 0.3210 x $249.89, less $0.75",
+         "$79.46",
+         "-7.9%"
+        ],
+        [
+         "Everyone elects cash: 40% cash, 60% stock",
+         "$83.37",
+         "-3.4%"
+        ],
+        [
+         "Price implies: about 70% cash, 30% stock",
+         "$86.29",
+         "0%"
+        ],
+        [
+         "Holders of 57.6% take stock, the rest elect cash: 94% cash",
+         "$88.69",
+         "+2.8%"
+        ]
+       ]
+      }
+     },
+     "Our reading of the arithmetic: the market is not pricing the 40% cash floor. Working back from $86.29, buyers are paying for roughly 70% cash and 30% stock. That only happens if far fewer than all holders ask for cash. Shares that make no election are treated as electing stock, and the holders who signed the written consent own about 57.6% of Globalstar. They have not said how they will elect, and the support agreement does not say either, but if they took stock and everyone else elected cash, cash electors would get about 94% cash, worth $88.69. The price sits between the floor and that case.",
+     "Two other levers move the number. Each $10 on Amazon's price changes the stock leg by $3.21 and the 40/60 floor by about $1.93. And the Apple deduction falls as Globalstar hits C-3 milestones, so it can add back up to about $0.75 a share before closing. All figures in this section are our calculations from the filings and closing prices."
+    ]
+   ],
+   [
+    "What has to happen before closing",
+    [
+     {
+      "list": [
+       "The second HIBLEO-4 launch, and whatever operating milestones follow. The satellites are built by [MDA Space](/stocks/mda) and launched by [SpaceX](/stocks/spcx).",
+       "The remaining foreign approvals, including the French spectrum and telecoms authorities, plus the C-3 authorisations Amazon requires.",
+       "The election form: it must be mailed at least 20 business days before the election deadline, which falls three business days before closing. So closing comes at least 23 business days, about five weeks, after the form goes out. On our count, even a form mailed next week points to mid-January 2027 at the earliest.",
+       "A joint press release at least five business days before the election deadline, which is when holders learn the final timetable."
+      ]
+     }
+    ]
+   ],
+   [
+    "If the deal slips or fails",
+    [
+     "Slipping past 13 April 2027 does not end the deal if the open items are regulatory or satellite conditions: the outside date extends automatically. If it fails in specified circumstances, Globalstar pays Amazon $419.8M or Amazon pays Globalstar $592.1M, according to the merger filings. Amazon's own satellite-to-phone service is not due to start deploying until 2028, so Globalstar's spectrum and its Apple service are how it competes with SpaceX and [AST SpaceMobile](/stocks/asts) sooner; our [FCC approval analysis](/articles/fcc-approves-amazon-globalstar-deal) and [spectrum race piece](/articles/direct-to-device-spectrum-race-spacex-amazon-ast) cover why."
+    ]
+   ],
+   [
+    "Dates and thresholds to watch",
+    [
+     {
+      "list": [
+       "The second HIBLEO-4 launch, listed for no earlier than December 2026: see the [launch page](/launches/globalstar-hibleo-4-second-launch).",
+       "Mailing of the election form, which will also give the first update on the Apple deduction since July.",
+       "Amazon at $280.38, where the stock leg reaches the full $90 less the deduction.",
+       "13 April 2027, the first outside date, then 13 October 2027 and 13 April 2028.",
+       "The last reported quarter is on the [Globalstar Q3 2026 results](/results/gsat-q3-2026) page, and the live price on the [GSAT stock page](/stocks/gsat)."
+      ]
+     }
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Has the Amazon Globalstar deal closed?",
+    "No. As of 11 December 2026 both companies expect it to close in 2027. The FCC approved it on 27 October and the US antitrust waiting period expired on 17 July, but other approvals and HIBLEO-4 satellite milestones remain."
+   ],
+   [
+    "Do Globalstar shareholders get to vote?",
+    "No. Holders of about 57.6% of the shares approved the deal by written consent on 13 April 2026, which was enough to adopt the merger agreement."
+   ],
+   [
+    "What happens if I do not elect cash or stock?",
+    "Shares with no valid election are treated as electing stock, so they receive 0.3210 Amazon shares each (less the Apple deduction) when Amazon trades below $280.38, rather than any cash."
+   ],
+   [
+    "Why is Globalstar stock below $90?",
+    "Because $90 is the cash price before the roughly $0.75 Apple deduction, cash is capped at 40% of shares, and the stock leg was worth $80.21 at Amazon's 10 December close. On our sums GSAT's $86.29 prices in about 70% cash."
+   ]
+  ],
+  "sources": [
+   [
+    "Amazon prospectus (424B3) for the Globalstar mergers, via StockTitan",
+    "https://www.stocktitan.net/sec-filings/AMZN/424b3-amazon-com-inc-prospectus-filed-pursuant-to-rule-424-b-3-b6be7107021d.html"
+   ],
+   [
+    "Globalstar information statement DEFM14C (18 August 2026), SEC",
+    "https://www.sec.gov/Archives/edgar/data/1366868/000114036126033587/ny20070552x1_defm14c.htm"
+   ],
+   [
+    "Amazon Form S-4 for the Globalstar mergers, via StockTitan",
+    "https://www.stocktitan.net/sec-filings/AMZN/s-4-amazon-com-inc-business-combination-registration-c9a2ececfd00.html"
+   ],
+   [
+    "Globalstar 8-K on the Amazon merger agreement, via StockTitan",
+    "https://www.stocktitan.net/sec-filings/GSAT/8-k-globalstar-inc-reports-material-event-11ee05fb4a39.html"
+   ],
+   [
+    "OCC Information Memo 59686 (31 August 2026)",
+    "https://infomemo.theocc.com/infomemos?number=59686"
+   ],
+   [
+    "FCC news release: FCC Approves Amazon Leo's Acquisition of Globalstar (27 October 2026)",
+    "https://docs.fcc.gov/public/attachments/DOC-426214A1.pdf"
+   ],
+   [
+    "Amazon: Amazon to acquire Globalstar and expand Amazon Leo satellite network (14 April 2026)",
+    "https://www.aboutamazon.com/news/company-news/amazon-globalstar-apple"
+   ],
+   [
+    "Next Spaceflight: Globalstar 2-R Mission 2",
+    "https://nextspaceflight.com/launches/details/7896/"
+   ],
+   [
+    "Space Launch Schedule: Falcon 9, Globalstar 2-R Mission 2",
+    "https://www.spacelaunchschedule.com/launch/falcon-9-block-5-globalstar-2-r-mission-2-x-9/"
+   ],
+   [
+    "StockAnalysis: Amazon (AMZN) price history",
+    "https://stockanalysis.com/stocks/amzn/history/"
+   ],
+   [
+    "Orbit Alpha: Globalstar (GSAT) quote",
+    "https://www.orbitalpha.cloud/stocks/gsat"
    ]
   ]
  }
